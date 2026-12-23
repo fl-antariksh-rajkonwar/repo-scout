@@ -1,0 +1,104 @@
+"""Central configuration for repo-scout.
+
+All editable settings — search queries, filters, scoring weights, model names,
+API version, and file paths — live here so nothing is scattered across scripts.
+"""
+
+from pathlib import Path
+
+# Paths
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data"
+CACHE_DIR = BASE_DIR / "cache"
+GITHUB_CACHE_DIR = CACHE_DIR / "github"
+LLM_CACHE_DIR = CACHE_DIR / "llm"
+TEARDOWNS_DIR = DATA_DIR / "teardowns"
+
+RAW_REPOS_PATH = DATA_DIR / "raw_repos.json"
+STAR_HISTORY_TEST_PATH = DATA_DIR / "star_history_test.json"
+FILTERED_REPOS_PATH = DATA_DIR / "filtered_repos.json"
+DROPPED_LOG_PATH = DATA_DIR / "dropped_log.json"
+SCORED_REPOS_PATH = DATA_DIR / "scored_repos.json"
+RESEARCH_NOTES_PATH = DATA_DIR / "research_notes.json"
+TEARDOWNS_META_PATH = DATA_DIR / "teardowns_meta.json"
+REVIEWS_PATH = BASE_DIR / "reviews.json"
+
+# GitHub REST API settings
+GITHUB_API_BASE = "https://api.github.com"
+GITHUB_API_VERSION = "2026-03-10"
+GITHUB_REQUEST_TIMEOUT = 30
+GITHUB_MAX_RETRIES = 4
+GITHUB_MIN_DELAY_SECONDS = 0.25
+
+# Gemini model names (single place to swap models or providers)
+MODEL_SCORING = "gemini-3.5-flash-lite"
+MODEL_TEARDOWN = "gemini-3.8-flash"
+LLM_MAX_RETRIES = 4
+
+# Stage 1: Search
+CREATED_WITHIN_DAYS = 365
+PUSHED_WITHIN_DAYS = 30
+SEARCH_STAR_RANGE = "50..5000"
+PER_CATEGORY_LIMIT = 33
+SEARCH_PER_QUERY = 30
+
+# One simple phrase per query (no OR operators) so GitHub parses every filter
+# predictably and every category receives an equal slice of unique repos.
+SEARCH_QUERIES = {
+    "agent_frameworks": [
+        '"ai agent" framework in:name,description,topics',
+        'topic:ai-agents framework',
+    ],
+    "agent_memory": [
+        '"agent memory" in:name,description,topics',
+        '"memory for agents" in:name,description,topics',
+        'topic:ai-agents memory',
+    ],
+    "agent_evals": [
+        '"agent eval" in:name,description,topics',
+        '"agent evaluation" in:name,description,topics',
+        '"llm eval" in:name,description,topics',
+        'topic:ai-agents evaluation',
+    ],
+    "agent_observability": [
+        '"agent observability" in:name,description,topics',
+        '"agent tracing" in:name,description,topics',
+        '"llm observability" in:name,description,topics',
+        'topic:ai-agents observability',
+    ],
+    "agent_sandboxes": [
+        '"agent sandbox" in:name,description,topics',
+        '"code sandbox" in:name,description,topics',
+        'topic:ai-agents sandbox',
+    ],
+    "agent_tool_integration": [
+        '"mcp server" in:name,description,topics',
+        '"agent tools" in:name,description,topics',
+        '"tool calling" in:name,description,topics',
+        'topic:mcp-server agent',
+    ],
+}
+
+# Stage 2: Filter
+EXCLUDE_REPOS = [
+    "composio",
+]
+MAX_STARS = 5000
+MAX_FILTERED_REPOS = 40
+
+# Stage 3: Score
+SCORE_BATCH_SIZE = 5
+README_MAX_CHARS = 3500
+SCORE_WEIGHTS = {
+    "stars_30d": 0.30,
+    "commercial_potential": 0.20,
+    "outside_issues": 0.15,
+    "problem_importance": 0.15,
+    "commits_30d": 0.10,
+    "contributors": 0.05,
+    "total_stars": 0.05,
+}
+
+# Stage 4: Research
+TOP_N_RESEARCH = 5
+MAX_RESEARCH_LOOKUPS = 4

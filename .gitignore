@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw API and LLM response cache (local only, saves quota on reruns)
+cache/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

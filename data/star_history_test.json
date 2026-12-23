@@ -1,0 +1,107 @@
+{
+  "endpoint": "/repos/{owner}/{repo}/stargazers/history",
+  "api_version": "2026-03-10",
+  "tested_at": "2026-12-23T14:18:59.387936+00:00",
+  "results": [
+    {
+      "full_name": "skyhook-io/radar",
+      "total_stars": 4537,
+      "http_status": 200,
+      "cached": false,
+      "weeks_returned": 10,
+      "sum_first_4_weeks": 303,
+      "sample_buckets": [
+        {
+          "week": 1797724800,
+          "total": 47,
+          "days": [
+            8,
+            18,
+            17,
+            4,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "week": 1797120000,
+          "total": 77,
+          "days": [
+            9,
+            18,
+            9,
+            17,
+            11,
+            7,
+            6
+          ]
+        },
+        {
+          "week": 1796515200,
+          "total": 65,
+          "days": [
+            13,
+            7,
+            7,
+            17,
+            11,
+            9,
+            1
+          ]
+        }
+      ],
+      "error": null
+    },
+    {
+      "full_name": "CopilotKit/OpenIntelligentUI",
+      "total_stars": 4518,
+      "http_status": 200,
+      "cached": false,
+      "weeks_returned": 10,
+      "sum_first_4_weeks": 211,
+      "sample_buckets": [
+        {
+          "week": 1797724800,
+          "total": 56,
+          "days": [
+            19,
+            22,
+            12,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "week": 1797120000,
+          "total": 91,
+          "days": [
+            5,
+            6,
+            6,
+            6,
+            5,
+            30,
+            33
+          ]
+        },
+        {
+          "week": 1796515200,
+          "total": 29,
+          "days": [
+            4,
+            6,
+            7,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      ],
+      "error": null
+    }
+  ]
+}
