@@ -84,11 +84,15 @@ EXCLUDE_REPOS = [
     "composio",
 ]
 MAX_STARS = 5000
-MAX_FILTERED_REPOS = 40
+MAX_FILTERED_REPOS = 60
 
 # Stage 3: Score
 SCORE_BATCH_SIZE = 5
 README_MAX_CHARS = 3500
+SCORE_LOOKBACK_DAYS = 30
+COMMITS_MAX_PAGES = 5       # up to 500 commits in last 30 days
+CONTRIBUTORS_MAX_PAGES = 5  # up to 500 mapped GitHub contributors
+ISSUES_MAX_PAGES = 2        # up to 200 most recent issues/PRs checked
 SCORE_WEIGHTS = {
     "stars_30d": 0.30,
     "commercial_potential": 0.20,
@@ -98,6 +102,14 @@ SCORE_WEIGHTS = {
     "contributors": 0.05,
     "total_stars": 0.05,
 }
+TEAM_AUTHOR_ASSOCIATIONS = {"OWNER", "MEMBER", "COLLABORATOR"}
+
+# "check the stars" flag thresholds (shown for review, NOT deducted from score)
+FLAG_UNDER_DAYS = 14
+FLAG_SINGLE_DAY_SHARE = 0.50
+FLAG_MIN_FORK_RATIO = 0.03
+FLAG_MIN_STARS_FOR_FORK_RATIO = 100
+LLM_BATCH_DELAY_SECONDS = 1.5
 
 # Stage 4: Research
 TOP_N_RESEARCH = 5

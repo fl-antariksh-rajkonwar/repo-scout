@@ -8,7 +8,7 @@ import sys
 def main(argv: list[str]) -> int:
     if len(argv) < 2:
         print("Usage: python run.py <stage>")
-        print("Available stages right now: stage1, stage2")
+        print("Available stages right now: stage1, stage2, stage3")
         return 1
 
     command = argv[1].lower()
@@ -22,9 +22,14 @@ def main(argv: list[str]) -> int:
 
         run_stage2()
         return 0
+    if command == "stage3":
+        from stage3_score import run_stage3
+
+        run_stage3()
+        return 0
 
     print(f"Unknown command: {command}")
-    print("Available stages right now: stage1, stage2")
+    print("Available stages right now: stage1, stage2, stage3")
     return 1
 
 

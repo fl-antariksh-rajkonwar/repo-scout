@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-23T14:23:54.151985+00:00",
+  "generated_at": "2026-12-23T14:48:13.615660+00:00",
   "input_count": 198,
-  "passed_before_cutoff": 168,
-  "kept_count": 40,
-  "dropped_count": 158,
+  "passed_before_cutoff": 169,
+  "kept_count": 60,
+  "dropped_count": 138,
   "max_stars": 5000,
-  "max_filtered_repos": 40,
+  "max_filtered_repos": 60,
   "exclude_repos": [
     "composio"
   ],
   "dropped_by_reason": {
-    "no real code": 10,
+    "no real code": 9,
     "tutorial/course": 6,
     "awesome list": 14,
-    "below cutoff": 128
+    "below cutoff": 109
   },
   "repos": [
     {
@@ -54,7 +54,7 @@
         "topic:ai-agents framework"
       ],
       "age_days": 13.3,
-      "stars_per_day": 223.837
+      "stars_per_day": 223.552
     },
     {
       "id": 1485631459,
@@ -84,7 +84,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 17.2,
-      "stars_per_day": 163.516
+      "stars_per_day": 163.355
     },
     {
       "id": 1473475459,
@@ -123,7 +123,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 26.9,
-      "stars_per_day": 97.315
+      "stars_per_day": 97.253
     },
     {
       "id": 1464795219,
@@ -174,7 +174,7 @@
         "\"ai agent\" framework in:name,description,topics"
       ],
       "age_days": 33.6,
-      "stars_per_day": 73.879
+      "stars_per_day": 73.842
     },
     {
       "id": 1374472673,
@@ -212,8 +212,8 @@
       "matched_queries": [
         "topic:ai-agents memory"
       ],
-      "age_days": 97.0,
-      "stars_per_day": 44.506
+      "age_days": 97.1,
+      "stars_per_day": 44.498
     },
     {
       "id": 1422053844,
@@ -242,8 +242,8 @@
       "matched_queries": [
         "\"mcp server\" in:name,description,topics"
       ],
-      "age_days": 68.1,
-      "stars_per_day": 34.638
+      "age_days": 68.2,
+      "stars_per_day": 34.629
     },
     {
       "id": 1495477223,
@@ -293,8 +293,8 @@
       "matched_queries": [
         "topic:ai-agents observability"
       ],
-      "age_days": 9.7,
-      "stars_per_day": 33.272
+      "age_days": 9.8,
+      "stars_per_day": 33.215
     },
     {
       "id": 1409660690,
@@ -343,7 +343,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 76.5,
-      "stars_per_day": 31.009
+      "stars_per_day": 31.002
     },
     {
       "id": 1374933474,
@@ -391,7 +391,7 @@
         "topic:ai-agents sandbox"
       ],
       "age_days": 96.8,
-      "stars_per_day": 30.09
+      "stars_per_day": 30.084
     },
     {
       "id": 1354059245,
@@ -435,7 +435,7 @@
         "topic:ai-agents memory"
       ],
       "age_days": 112.7,
-      "stars_per_day": 26.791
+      "stars_per_day": 26.787
     },
     {
       "id": 1329291338,
@@ -482,7 +482,7 @@
         "topic:ai-agents sandbox"
       ],
       "age_days": 135.6,
-      "stars_per_day": 25.151
+      "stars_per_day": 25.148
     },
     {
       "id": 1327679001,
@@ -533,7 +533,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 137.1,
-      "stars_per_day": 24.84
+      "stars_per_day": 24.837
     },
     {
       "id": 1342886503,
@@ -583,7 +583,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 123.0,
-      "stars_per_day": 24.7
+      "stars_per_day": 24.696
     },
     {
       "id": 1497885396,
@@ -613,7 +613,7 @@
         "\"agent evaluation\" in:name,description,topics"
       ],
       "age_days": 8.0,
-      "stars_per_day": 24.109
+      "stars_per_day": 24.059
     },
     {
       "id": 1261698251,
@@ -664,7 +664,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 199.5,
-      "stars_per_day": 20.666
+      "stars_per_day": 20.664
     },
     {
       "id": 1353897250,
@@ -713,8 +713,8 @@
       "matched_queries": [
         "\"mcp server\" in:name,description,topics"
       ],
-      "age_days": 112.8,
-      "stars_per_day": 19.303
+      "age_days": 112.9,
+      "stars_per_day": 19.3
     },
     {
       "id": 1248955957,
@@ -759,7 +759,7 @@
         "topic:ai-agents memory"
       ],
       "age_days": 212.3,
-      "stars_per_day": 18.967
+      "stars_per_day": 18.965
     },
     {
       "id": 1316317581,
@@ -809,8 +809,8 @@
       "matched_queries": [
         "\"mcp server\" in:name,description,topics"
       ],
-      "age_days": 146.9,
-      "stars_per_day": 17.954
+      "age_days": 147.0,
+      "stars_per_day": 17.952
     },
     {
       "id": 1351289337,
@@ -859,7 +859,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 115.2,
-      "stars_per_day": 17.729
+      "stars_per_day": 17.726
     },
     {
       "id": 1231135337,
@@ -910,7 +910,7 @@
         "topic:ai-agents sandbox"
       ],
       "age_days": 230.9,
-      "stars_per_day": 17.636
+      "stars_per_day": 17.635
     },
     {
       "id": 1448712866,
@@ -948,7 +948,7 @@
         "topic:ai-agents observability"
       ],
       "age_days": 46.8,
-      "stars_per_day": 16.984
+      "stars_per_day": 16.978
     },
     {
       "id": 1208239711,
@@ -984,7 +984,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 255.5,
-      "stars_per_day": 16.845
+      "stars_per_day": 16.844
     },
     {
       "id": 1339271188,
@@ -1035,7 +1035,7 @@
         "topic:ai-agents framework"
       ],
       "age_days": 126.3,
-      "stars_per_day": 16.195
+      "stars_per_day": 16.193
     },
     {
       "id": 1219009070,
@@ -1065,7 +1065,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 244.1,
-      "stars_per_day": 15.823
+      "stars_per_day": 15.822
     },
     {
       "id": 1180226026,
@@ -1110,8 +1110,8 @@
       "matched_queries": [
         "topic:ai-agents framework"
       ],
-      "age_days": 285.7,
-      "stars_per_day": 15.812
+      "age_days": 285.8,
+      "stars_per_day": 15.811
     },
     {
       "id": 1219087723,
@@ -1164,7 +1164,7 @@
         "topic:ai-agents observability"
       ],
       "age_days": 244.0,
-      "stars_per_day": 15.786
+      "stars_per_day": 15.785
     },
     {
       "id": 1208430144,
@@ -1205,7 +1205,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 255.2,
-      "stars_per_day": 15.677
+      "stars_per_day": 15.676
     },
     {
       "id": 1202549948,
@@ -1253,8 +1253,8 @@
       "matched_queries": [
         "\"ai agent\" framework in:name,description,topics"
       ],
-      "age_days": 261.3,
-      "stars_per_day": 15.608
+      "age_days": 261.4,
+      "stars_per_day": 15.607
     },
     {
       "id": 1234537369,
@@ -1305,7 +1305,7 @@
         "topic:ai-agents memory"
       ],
       "age_days": 227.2,
-      "stars_per_day": 15.578
+      "stars_per_day": 15.577
     },
     {
       "id": 1496156677,
@@ -1356,7 +1356,7 @@
         "\"agent sandbox\" in:name,description,topics"
       ],
       "age_days": 9.2,
-      "stars_per_day": 13.851
+      "stars_per_day": 13.825
     },
     {
       "id": 1137865761,
@@ -1457,8 +1457,8 @@
       "matched_queries": [
         "\"mcp server\" in:name,description,topics"
       ],
-      "age_days": 270.2,
-      "stars_per_day": 12.511
+      "age_days": 270.3,
+      "stars_per_day": 12.51
     },
     {
       "id": 1300173275,
@@ -1509,7 +1509,7 @@
         "\"mcp server\" in:name,description,topics"
       ],
       "age_days": 162.3,
-      "stars_per_day": 12.189
+      "stars_per_day": 12.188
     },
     {
       "id": 1273845951,
@@ -1553,7 +1553,7 @@
         "topic:ai-agents sandbox"
       ],
       "age_days": 187.6,
-      "stars_per_day": 11.924
+      "stars_per_day": 11.923
     },
     {
       "id": 1414493071,
@@ -1598,8 +1598,8 @@
       "matched_queries": [
         "topic:ai-agents observability"
       ],
-      "age_days": 72.9,
-      "stars_per_day": 11.529
+      "age_days": 73.0,
+      "stars_per_day": 11.526
     },
     {
       "id": 1389096530,
@@ -1650,7 +1650,7 @@
         "topic:ai-agents observability"
       ],
       "age_days": 88.1,
-      "stars_per_day": 11.462
+      "stars_per_day": 11.46
     },
     {
       "id": 1405454424,
@@ -1680,7 +1680,7 @@
         "\"memory for agents\" in:name,description,topics"
       ],
       "age_days": 79.2,
-      "stars_per_day": 11.234
+      "stars_per_day": 11.231
     },
     {
       "id": 1233956613,
@@ -1832,8 +1832,895 @@
       "matched_queries": [
         "topic:ai-agents sandbox"
       ],
-      "age_days": 81.7,
-      "stars_per_day": 10.753
+      "age_days": 81.8,
+      "stars_per_day": 10.751
+    },
+    {
+      "id": 1420250493,
+      "full_name": "uclanlp/OpenVLHarness",
+      "name": "OpenVLHarness",
+      "html_url": "https://github.com/uclanlp/OpenVLHarness",
+      "homepage": "https://openvlharness.github.io/",
+      "description": "Official Code for OpenVLHarness: Real-World Visual Agentic Tool‑Use with Multimodal Memory (ICLR 2027)",
+      "language": "Python",
+      "topics": [
+        "agent-harness",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "coding-agent",
+        "deep-research",
+        "efficiency",
+        "grounded-reasoning",
+        "harness-engineering",
+        "harness-optimization",
+        "llm",
+        "llm-agents",
+        "mllm",
+        "multimodal",
+        "multimodal-search",
+        "multimodal-tools",
+        "perception",
+        "rsi",
+        "spatial-reasoning",
+        "tool-use"
+      ],
+      "stargazers_count": 726,
+      "forks_count": 76,
+      "open_issues_count": 3,
+      "size_kb": 19228,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "MIT",
+      "created_at": "2026-10-15T06:01:30Z",
+      "updated_at": "2026-12-23T11:40:54Z",
+      "pushed_at": "2026-12-19T22:22:57Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"agent tools\" in:name,description,topics"
+      ],
+      "age_days": 69.4,
+      "stars_per_day": 10.466
+    },
+    {
+      "id": 1229492049,
+      "full_name": "KevRojo/Dulus",
+      "name": "Dulus",
+      "html_url": "https://github.com/KevRojo/Dulus",
+      "homepage": "https://dulus.ai/benchmarks",
+      "description": "Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference. Available across Desktop GUI, Web, CLI, and Telegram. Access a catalog of 2,000+ MCP servers and 100K+ skills, connect 100+ providers through LiteLLM, or run Dulus hosted models: ~40. Work ",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "assistant",
+        "claude",
+        "cli",
+        "dulus",
+        "openai"
+      ],
+      "stargazers_count": 2386,
+      "forks_count": 19,
+      "open_issues_count": 0,
+      "size_kb": 45987,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "GPL-3.0",
+      "created_at": "2026-05-05T05:13:43Z",
+      "updated_at": "2026-12-23T13:14:51Z",
+      "pushed_at": "2026-12-16T23:29:29Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"mcp server\" in:name,description,topics"
+      ],
+      "age_days": 232.4,
+      "stars_per_day": 10.267
+    },
+    {
+      "id": 1135891523,
+      "full_name": "microsoft/skills",
+      "name": "skills",
+      "html_url": "https://github.com/microsoft/skills",
+      "homepage": "https://microsoft.github.io/skills/",
+      "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "agents",
+        "azure",
+        "foundry",
+        "mcp",
+        "sdk",
+        "skills"
+      ],
+      "stargazers_count": 3369,
+      "forks_count": 397,
+      "open_issues_count": 99,
+      "size_kb": 23448,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "MIT",
+      "created_at": "2026-01-16T18:34:20Z",
+      "updated_at": "2026-12-23T14:58:07Z",
+      "pushed_at": "2026-12-23T11:03:48Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"mcp server\" in:name,description,topics"
+      ],
+      "age_days": 340.8,
+      "stars_per_day": 9.884
+    },
+    {
+      "id": 1213212865,
+      "full_name": "espressif/esp-claw",
+      "name": "esp-claw",
+      "html_url": "https://github.com/espressif/esp-claw",
+      "homepage": "https://esp-claw.com/",
+      "description": "ESP-Claw, a \"Chat Coding\" AI agent framework for IoT devices",
+      "language": "C",
+      "topics": [],
+      "stargazers_count": 2469,
+      "forks_count": 544,
+      "open_issues_count": 100,
+      "size_kb": 260363,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "master",
+      "license": "Apache-2.0",
+      "created_at": "2026-04-17T06:40:46Z",
+      "updated_at": "2026-12-23T05:41:31Z",
+      "pushed_at": "2026-12-23T11:22:16Z",
+      "matched_categories": [
+        "agent_frameworks"
+      ],
+      "matched_queries": [
+        "\"ai agent\" framework in:name,description,topics"
+      ],
+      "age_days": 250.3,
+      "stars_per_day": 9.863
+    },
+    {
+      "id": 1454076269,
+      "full_name": "relai-ai/agent-eval-loop",
+      "name": "agent-eval-loop",
+      "html_url": "https://github.com/relai-ai/agent-eval-loop",
+      "homepage": "https://relai.ai",
+      "description": "Build evals from traces, code, and coding sessions, then measure and improve AI agent behavior, including your coding agents",
+      "language": "Python",
+      "topics": [
+        "agent-evals",
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "hill-climbing",
+        "trace-analysis"
+      ],
+      "stargazers_count": 402,
+      "forks_count": 29,
+      "open_issues_count": 1,
+      "size_kb": 2068,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "created_at": "2026-11-11T14:20:50Z",
+      "updated_at": "2026-12-23T15:12:38Z",
+      "pushed_at": "2026-12-22T15:00:04Z",
+      "matched_categories": [
+        "agent_evals"
+      ],
+      "matched_queries": [
+        "\"agent eval\" in:name,description,topics"
+      ],
+      "age_days": 42.0,
+      "stars_per_day": 9.567
+    },
+    {
+      "id": 1230831838,
+      "full_name": "OpenOSINT/OpenOSINT",
+      "name": "OpenOSINT",
+      "html_url": "https://github.com/OpenOSINT/OpenOSINT",
+      "homepage": "https://openosint.tech",
+      "description": "Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to start.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "attack-surface",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cybersecurity",
+        "dmarc",
+        "domain-security",
+        "holehe",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "osint",
+        "osint-agent",
+        "osint-tools",
+        "passive-reconnaissance",
+        "reconnaissance",
+        "sherlock",
+        "threat-intelligence"
+      ],
+      "stargazers_count": 2124,
+      "forks_count": 330,
+      "open_issues_count": 35,
+      "size_kb": 105584,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "MIT",
+      "created_at": "2026-05-06T11:12:42Z",
+      "updated_at": "2026-12-23T18:59:38Z",
+      "pushed_at": "2026-12-23T11:13:49Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"mcp server\" in:name,description,topics"
+      ],
+      "age_days": 231.1,
+      "stars_per_day": 9.189
+    },
+    {
+      "id": 1350914890,
+      "full_name": "useagenthq/useagent",
+      "name": "useagent",
+      "html_url": "https://github.com/useagenthq/useagent",
+      "homepage": "https://useagent.org",
+      "description": "Open-source AI coworkers and the open-source Devin alternative. Each one runs Claude Code, Codex or OpenCode in its own cloud computer, takes work from Slack, the web or a schedule, and asks before it opens a PR or changes your apps. Self-hostable.",
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-coworker",
+        "ai-teammates",
+        "automation",
+        "claude",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "computer-use",
+        "developer-tools",
+        "devin-alternative",
+        "mcp",
+        "open-source",
+        "opencode",
+        "sandbox",
+        "self-hosted",
+        "slack-bot",
+        "typescript"
+      ],
+      "stargazers_count": 1026,
+      "forks_count": 97,
+      "open_issues_count": 132,
+      "size_kb": 57365,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "AGPL-3.0",
+      "created_at": "2026-08-29T21:14:31Z",
+      "updated_at": "2026-12-23T18:34:52Z",
+      "pushed_at": "2026-12-23T16:16:17Z",
+      "matched_categories": [
+        "agent_sandboxes"
+      ],
+      "matched_queries": [
+        "topic:ai-agents sandbox"
+      ],
+      "age_days": 115.7,
+      "stars_per_day": 8.865
+    },
+    {
+      "id": 1315771979,
+      "full_name": "AML-memory/agent-memory-leaderboard",
+      "name": "agent-memory-leaderboard",
+      "html_url": "https://github.com/AML-memory/agent-memory-leaderboard",
+      "homepage": null,
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 1306,
+      "forks_count": 89,
+      "open_issues_count": 7,
+      "size_kb": 1725,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": null,
+      "created_at": "2026-07-29T06:24:13Z",
+      "updated_at": "2026-12-23T06:58:27Z",
+      "pushed_at": "2026-11-27T09:53:17Z",
+      "matched_categories": [
+        "agent_memory"
+      ],
+      "matched_queries": [
+        "\"agent memory\" in:name,description,topics"
+      ],
+      "age_days": 147.4,
+      "stars_per_day": 8.863
+    },
+    {
+      "id": 1215280164,
+      "full_name": "uber/ADR",
+      "name": "ADR",
+      "html_url": "https://github.com/uber/ADR",
+      "homepage": "https://arxiv.org/abs/2605.17380",
+      "description": "ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.",
+      "language": "Python",
+      "topics": [
+        "agent-security",
+        "ai-agents",
+        "ai-security",
+        "benchmark",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "llm-security",
+        "mcp",
+        "model-context-protocol",
+        "prompt-injection",
+        "threat-detection"
+      ],
+      "stargazers_count": 2192,
+      "forks_count": 240,
+      "open_issues_count": 52,
+      "size_kb": 24525,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "created_at": "2026-04-19T18:01:42Z",
+      "updated_at": "2026-12-23T19:41:17Z",
+      "pushed_at": "2026-12-22T22:25:43Z",
+      "matched_categories": [
+        "agent_observability"
+      ],
+      "matched_queries": [
+        "topic:ai-agents observability"
+      ],
+      "age_days": 247.9,
+      "stars_per_day": 8.844
+    },
+    {
+      "id": 1127761357,
+      "full_name": "arcboxlabs/arcbox",
+      "name": "arcbox",
+      "html_url": "https://github.com/arcboxlabs/arcbox",
+      "homepage": "https://arcbox.dev",
+      "description": "Run AI agents on real and isolated machines — own kernel, filesystem, and network — with <100ms boot. Local first, OCI compatible, pure Rust.",
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "computer-use",
+        "containers",
+        "docker",
+        "firecracker",
+        "microvm",
+        "rust",
+        "sandbox",
+        "virtual-machine",
+        "virtualization"
+      ],
+      "stargazers_count": 3105,
+      "forks_count": 152,
+      "open_issues_count": 39,
+      "size_kb": 65464,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "master",
+      "license": "Apache-2.0",
+      "created_at": "2026-01-04T14:46:50Z",
+      "updated_at": "2026-12-23T07:57:04Z",
+      "pushed_at": "2026-12-21T09:12:23Z",
+      "matched_categories": [
+        "agent_sandboxes"
+      ],
+      "matched_queries": [
+        "topic:ai-agents sandbox"
+      ],
+      "age_days": 353.0,
+      "stars_per_day": 8.796
+    },
+    {
+      "id": 1178117518,
+      "full_name": "0xMassi/webclaw",
+      "name": "webclaw",
+      "html_url": "https://github.com/0xMassi/webclaw",
+      "homepage": "https://webclaw.io",
+      "description": "Fast, local-first web content extraction for LLMs. Scrape, crawl, extract structured data — all from Rust. CLI, REST API, and MCP server.",
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "ai-scraping",
+        "apify-alternative",
+        "cli",
+        "crawl4ai-alternative",
+        "firecrawl-alternative",
+        "html-to-markdown",
+        "jina-alternative",
+        "llm",
+        "markdown",
+        "mcp",
+        "mcp-server",
+        "rust",
+        "scraperapi-alternative",
+        "scrapingbee-alternative",
+        "self-hosted",
+        "tls-fingerprinting",
+        "web-crawler",
+        "web-extraction",
+        "web-scraping"
+      ],
+      "stargazers_count": 2521,
+      "forks_count": 249,
+      "open_issues_count": 7,
+      "size_kb": 10801,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "AGPL-3.0",
+      "created_at": "2026-03-10T17:50:15Z",
+      "updated_at": "2026-12-23T15:47:25Z",
+      "pushed_at": "2026-12-23T17:57:17Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"mcp server\" in:name,description,topics"
+      ],
+      "age_days": 287.9,
+      "stars_per_day": 8.757
+    },
+    {
+      "id": 1171376163,
+      "full_name": "nitrocloudofficial/nitrostack",
+      "name": "nitrostack",
+      "html_url": "https://github.com/nitrocloudofficial/nitrostack",
+      "homepage": "https://nitrostack.ai",
+      "description": "The full-stack TypeScript framework to build, test, and deploy production-ready MCP servers and AI-native apps.",
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "ai",
+        "chatgpt",
+        "chatgpt-apps",
+        "claude",
+        "claude-apps",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "mcp-servers",
+        "mcp-tools",
+        "mcpagents",
+        "mcpapps",
+        "model-context-protocol",
+        "modelcontextprotocol"
+      ],
+      "stargazers_count": 2561,
+      "forks_count": 1524,
+      "open_issues_count": 69,
+      "size_kb": 323871,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "created_at": "2026-03-03T06:51:16Z",
+      "updated_at": "2026-12-22T16:31:26Z",
+      "pushed_at": "2026-12-07T12:53:28Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"mcp server\" in:name,description,topics"
+      ],
+      "age_days": 295.3,
+      "stars_per_day": 8.672
+    },
+    {
+      "id": 1456778160,
+      "full_name": "tartini-ai/agent-traffic-analytics",
+      "name": "agent-traffic-analytics",
+      "html_url": "https://github.com/tartini-ai/agent-traffic-analytics",
+      "homepage": "https://tartini.ai",
+      "description": "AgentCake: self-hosted session replay that shows whether your website visits come from humans or AI agents.",
+      "language": "Python",
+      "topics": [
+        "agent-detection",
+        "agentic-analytics",
+        "agentic-browser",
+        "agentic-commerce",
+        "ai-agent-detection",
+        "ai-agents",
+        "ai-analytics",
+        "analytics",
+        "analytics-dashboard",
+        "behavioral-analytics",
+        "bot-detection",
+        "browser-use",
+        "google-analytics-alternative",
+        "observability",
+        "product-analytics",
+        "self-hosted",
+        "session-replay",
+        "web-analytics",
+        "web-bot-auth",
+        "website-analytics"
+      ],
+      "stargazers_count": 337,
+      "forks_count": 33,
+      "open_issues_count": 5,
+      "size_kb": 93258,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "MIT",
+      "created_at": "2026-11-13T15:38:27Z",
+      "updated_at": "2026-12-23T07:16:03Z",
+      "pushed_at": "2026-12-22T01:38:14Z",
+      "matched_categories": [
+        "agent_observability"
+      ],
+      "matched_queries": [
+        "topic:ai-agents observability"
+      ],
+      "age_days": 40.0,
+      "stars_per_day": 8.432
+    },
+    {
+      "id": 1358571386,
+      "full_name": "okf-memory/okf-agent-memory",
+      "name": "okf-agent-memory",
+      "html_url": "https://github.com/okf-memory/okf-agent-memory",
+      "homepage": "https://okf-memory.dev",
+      "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
+      "language": "Go",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "bm25",
+        "coding-agents",
+        "developer-tools",
+        "git-native",
+        "go",
+        "golang",
+        "knowledge-base",
+        "knowledge-graph",
+        "llm-memory",
+        "markdown",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "okf",
+        "open-knowledge-format",
+        "persistent-memory"
+      ],
+      "stargazers_count": 905,
+      "forks_count": 74,
+      "open_issues_count": 4,
+      "size_kb": 945,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "develop",
+      "license": "MIT",
+      "created_at": "2026-09-05T21:26:04Z",
+      "updated_at": "2026-12-23T13:34:20Z",
+      "pushed_at": "2026-12-10T20:45:29Z",
+      "matched_categories": [
+        "agent_memory"
+      ],
+      "matched_queries": [
+        "\"agent memory\" in:name,description,topics",
+        "topic:ai-agents memory"
+      ],
+      "age_days": 108.7,
+      "stars_per_day": 8.324
+    },
+    {
+      "id": 1177640089,
+      "full_name": "Nexting-ai/nexting",
+      "name": "nexting",
+      "html_url": "https://github.com/Nexting-ai/nexting",
+      "homepage": "https://nexting.ai",
+      "description": "Not static workflows. Live agent scheduling. Open-source scheduler, MCP server, and skill for Claude Code, Codex, Cursor, Grok & more — route by live quota, guard file scope, cross-review diffs, and approve from your phone.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "agent-skills",
+        "ai-agents",
+        "android",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "device-sdk",
+        "grok",
+        "ios",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mobile-app",
+        "multi-agent",
+        "scheduler",
+        "smart-ring",
+        "wearable",
+        "windows"
+      ],
+      "stargazers_count": 2321,
+      "forks_count": 372,
+      "open_issues_count": 8,
+      "size_kb": 28530,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "MIT",
+      "created_at": "2026-03-10T08:15:23Z",
+      "updated_at": "2026-12-23T15:59:20Z",
+      "pushed_at": "2026-12-23T12:39:10Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"mcp server\" in:name,description,topics"
+      ],
+      "age_days": 288.3,
+      "stars_per_day": 8.051
+    },
+    {
+      "id": 1148838610,
+      "full_name": "earendil-works/gondolin",
+      "name": "gondolin",
+      "html_url": "https://github.com/earendil-works/gondolin",
+      "homepage": "https://earendil-works.github.io/gondolin",
+      "description": "Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox",
+      "language": "Rust",
+      "topics": [],
+      "stargazers_count": 2599,
+      "forks_count": 170,
+      "open_issues_count": 53,
+      "size_kb": 4829,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "Apache-2.0",
+      "created_at": "2026-02-03T12:30:54Z",
+      "updated_at": "2026-12-23T19:22:54Z",
+      "pushed_at": "2026-12-21T01:31:27Z",
+      "matched_categories": [
+        "agent_sandboxes"
+      ],
+      "matched_queries": [
+        "\"agent sandbox\" in:name,description,topics"
+      ],
+      "age_days": 323.1,
+      "stars_per_day": 8.044
+    },
+    {
+      "id": 1169880696,
+      "full_name": "LetsFG/LetsFG",
+      "name": "LetsFG",
+      "html_url": "https://github.com/LetsFG/LetsFG",
+      "homepage": "https://letsfg.co",
+      "description": "LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. Don't book before checking here: same hotels often 20% cheaper, every airline in the world, real trip costs. Then we book it for you. MCP server + Developer API.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "airline-api",
+        "booking",
+        "chatgpt",
+        "claude",
+        "cli",
+        "flight-search",
+        "flights",
+        "hotel-api",
+        "hotel-booking",
+        "hotels",
+        "mcp",
+        "mcp-server",
+        "openclaw",
+        "python-sdk",
+        "travel",
+        "travel-api",
+        "typescript-sdk"
+      ],
+      "stargazers_count": 2348,
+      "forks_count": 161,
+      "open_issues_count": 4,
+      "size_kb": 59982,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "NOASSERTION",
+      "created_at": "2026-03-01T11:17:50Z",
+      "updated_at": "2026-12-22T15:59:36Z",
+      "pushed_at": "2026-12-22T08:51:12Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"mcp server\" in:name,description,topics"
+      ],
+      "age_days": 297.1,
+      "stars_per_day": 7.902
+    },
+    {
+      "id": 1204488303,
+      "full_name": "zhitongblog/solomd",
+      "name": "solomd",
+      "html_url": "https://github.com/zhitongblog/solomd",
+      "homepage": "https://solomd.app",
+      "description": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server.",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "android",
+        "autogit",
+        "byok",
+        "cross-platform",
+        "ios",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "mcp",
+        "mcp-server",
+        "mdzip",
+        "note-taking",
+        "obsidian-alternative",
+        "tauri",
+        "typora-alternative",
+        "vue",
+        "whiteboard",
+        "wikilinks"
+      ],
+      "stargazers_count": 1996,
+      "forks_count": 156,
+      "open_issues_count": 50,
+      "size_kb": 106373,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "MIT",
+      "created_at": "2026-04-08T03:52:45Z",
+      "updated_at": "2026-12-23T16:27:34Z",
+      "pushed_at": "2026-12-23T11:50:28Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"mcp server\" in:name,description,topics"
+      ],
+      "age_days": 259.5,
+      "stars_per_day": 7.693
+    },
+    {
+      "id": 1205418973,
+      "full_name": "joeynyc/hermes-hudui",
+      "name": "hermes-hudui",
+      "html_url": "https://github.com/joeynyc/hermes-hudui",
+      "homepage": null,
+      "description": "Web UI consciousness monitor for Hermes — the AI agent with persistent memory",
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "dashboard",
+        "hermes-agent",
+        "llm",
+        "observability",
+        "python",
+        "typescript",
+        "web-ui"
+      ],
+      "stargazers_count": 1876,
+      "forks_count": 228,
+      "open_issues_count": 4,
+      "size_kb": 3815,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "main",
+      "license": "MIT",
+      "created_at": "2026-04-09T00:22:33Z",
+      "updated_at": "2026-12-23T09:55:43Z",
+      "pushed_at": "2026-12-22T10:30:08Z",
+      "matched_categories": [
+        "agent_observability"
+      ],
+      "matched_queries": [
+        "topic:ai-agents observability"
+      ],
+      "age_days": 258.6,
+      "stars_per_day": 7.254
+    },
+    {
+      "id": 1163421451,
+      "full_name": "vmoranv/jshookmcp",
+      "name": "jshookmcp",
+      "html_url": "https://github.com/vmoranv/jshookmcp",
+      "homepage": "https://vmoranv.github.io/jshookmcp/",
+      "description": "A search-first, profile-aware reverse-engineering workspace for AI agents — 735 tools across 36 domains in one MCP server.",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "anti-detection",
+        "browser-automation",
+        "chrome-devtools-protocol",
+        "debugging",
+        "deobfuscation",
+        "frida",
+        "javascript",
+        "js-reverse",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "network-analysis",
+        "reverse-engineering",
+        "security-analysis",
+        "source-maps",
+        "typescript",
+        "wasm",
+        "web-security"
+      ],
+      "stargazers_count": 2181,
+      "forks_count": 471,
+      "open_issues_count": 51,
+      "size_kb": 30456,
+      "fork": false,
+      "archived": false,
+      "disabled": false,
+      "default_branch": "master",
+      "license": "AGPL-3.0",
+      "created_at": "2026-02-21T15:58:16Z",
+      "updated_at": "2026-12-23T16:18:41Z",
+      "pushed_at": "2026-12-22T11:02:33Z",
+      "matched_categories": [
+        "agent_tool_integration"
+      ],
+      "matched_queries": [
+        "\"mcp server\" in:name,description,topics"
+      ],
+      "age_days": 305.0,
+      "stars_per_day": 7.152
     }
   ]
 }

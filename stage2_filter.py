@@ -78,7 +78,7 @@ TUTORIAL_PATTERNS = [
 
 PROMPT_SKILL_COLLECTION_PATTERNS = [
     re.compile(
-        r"\b(collection|library|pack|catalog|directory|set|bundle)\s+of\b"
+        r"\b(collection|library|pack|set|bundle)\s+of\b"
         r".{0,40}\b(prompts?|skills?|rules|personas?|agents?\.md|cursorrules|workflows?)\b"
     ),
     re.compile(r"\b(curated|awesome)\b.{0,30}\b(prompts?|skills?|rules|agents?\.md)\b"),

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T14:23:54.151985+00:00",
-  "dropped_count": 158,
+  "generated_at": "2026-12-23T14:48:13.615660+00:00",
+  "dropped_count": 138,
   "dropped_by_reason": {
-    "no real code": 10,
+    "no real code": 9,
     "tutorial/course": 6,
     "awesome list": 14,
-    "below cutoff": 128
+    "below cutoff": 109
   },
   "dropped": [
     {
@@ -13,7 +13,7 @@
       "html_url": "https://github.com/wondelai/skills",
       "stargazers_count": 3779,
       "age_days": 328.0,
-      "stars_per_day": 11.521,
+      "stars_per_day": 11.52,
       "language": "Shell",
       "reason": "no real code",
       "detail": "Prompt/skill collection pattern 'agent skills — business, marketing, ux'"
@@ -23,20 +23,10 @@
       "html_url": "https://github.com/datawhalechina/deepagents-in-action",
       "stargazers_count": 3119,
       "age_days": 232.3,
-      "stars_per_day": 13.429,
+      "stars_per_day": 13.428,
       "language": "Jupyter Notebook",
       "reason": "tutorial/course",
       "detail": "Topic 'course'"
-    },
-    {
-      "full_name": "KevRojo/Dulus",
-      "html_url": "https://github.com/KevRojo/Dulus",
-      "stargazers_count": 2386,
-      "age_days": 232.4,
-      "stars_per_day": 10.268,
-      "language": "Python",
-      "reason": "no real code",
-      "detail": "Prompt/skill collection pattern 'catalog of 2,000+ mcp servers and 100k+ skills'"
     },
     {
       "full_name": "anysearch-ai/anysearch-mcp-server",
@@ -53,7 +43,7 @@
       "html_url": "https://github.com/alexgaoth/awesome-reverse-engineered",
       "stargazers_count": 1956,
       "age_days": 72.9,
-      "stars_per_day": 26.842,
+      "stars_per_day": 26.836,
       "language": "Python",
       "reason": "awesome list",
       "detail": "Topic 'awesome'"
@@ -62,7 +52,7 @@
       "full_name": "VoltAgent/awesome-ai-agent-papers",
       "html_url": "https://github.com/VoltAgent/awesome-ai-agent-papers",
       "stargazers_count": 1950,
-      "age_days": 316.1,
+      "age_days": 316.2,
       "stars_per_day": 6.168,
       "language": null,
       "reason": "awesome list",
@@ -73,7 +63,7 @@
       "html_url": "https://github.com/benchflow-ai/awesome-evals",
       "stargazers_count": 1462,
       "age_days": 182.3,
-      "stars_per_day": 8.022,
+      "stars_per_day": 8.021,
       "language": null,
       "reason": "awesome list",
       "detail": "Topic 'awesome'"
@@ -83,7 +73,7 @@
       "html_url": "https://github.com/O2eg/prompt-and-agent-engineering",
       "stargazers_count": 1381,
       "age_days": 12.7,
-      "stars_per_day": 108.838,
+      "stars_per_day": 108.694,
       "language": "Python",
       "reason": "tutorial/course",
       "detail": "Topic 'textbook'"
@@ -92,8 +82,8 @@
       "full_name": "swapperfinance/swapper-toolkit",
       "html_url": "https://github.com/swapperfinance/swapper-toolkit",
       "stargazers_count": 852,
-      "age_days": 275.1,
-      "stars_per_day": 3.097,
+      "age_days": 275.2,
+      "stars_per_day": 3.096,
       "language": null,
       "reason": "no real code",
       "detail": "Primary language is None (no code language detected)"
@@ -122,7 +112,7 @@
       "full_name": "Always-On-Intelligence/awesome-always-on-personal-intelligence",
       "html_url": "https://github.com/Always-On-Intelligence/awesome-always-on-personal-intelligence",
       "stargazers_count": 339,
-      "age_days": 218.2,
+      "age_days": 218.3,
       "stars_per_day": 1.553,
       "language": "Python",
       "reason": "awesome list",
@@ -152,7 +142,7 @@
       "full_name": "Prompthon-IO/agent-systems-handbook",
       "html_url": "https://github.com/Prompthon-IO/agent-systems-handbook",
       "stargazers_count": 310,
-      "age_days": 247.0,
+      "age_days": 247.1,
       "stars_per_day": 1.255,
       "language": "MDX",
       "reason": "tutorial/course",
@@ -202,7 +192,7 @@
       "full_name": "neoneye/agent-memory-atlas",
       "html_url": "https://github.com/neoneye/agent-memory-atlas",
       "stargazers_count": 139,
-      "age_days": 149.9,
+      "age_days": 150.0,
       "stars_per_day": 0.927,
       "language": "HTML",
       "reason": "no real code",
@@ -223,7 +213,7 @@
       "html_url": "https://github.com/pju-hoge/a-letter-to-junior-agents",
       "stargazers_count": 107,
       "age_days": 74.2,
-      "stars_per_day": 1.442,
+      "stars_per_day": 1.441,
       "language": null,
       "reason": "no real code",
       "detail": "Primary language is None (no code language detected)"
@@ -243,7 +233,7 @@
       "html_url": "https://github.com/h9-tec/llm-application-system-design",
       "stargazers_count": 90,
       "age_days": 10.3,
-      "stars_per_day": 8.714,
+      "stars_per_day": 8.7,
       "language": null,
       "reason": "tutorial/course",
       "detail": "Matched pattern 'field guide'"
@@ -309,196 +299,6 @@
       "detail": "Matched pattern 'tutorial'"
     },
     {
-      "full_name": "uclanlp/OpenVLHarness",
-      "html_url": "https://github.com/uclanlp/OpenVLHarness",
-      "stargazers_count": 726,
-      "age_days": 69.3,
-      "stars_per_day": 10.469,
-      "language": "Python",
-      "reason": "below cutoff",
-      "detail": "Ranked #41 by stars/day (10.469); cutoff is top 40"
-    },
-    {
-      "full_name": "microsoft/skills",
-      "html_url": "https://github.com/microsoft/skills",
-      "stargazers_count": 3369,
-      "age_days": 340.8,
-      "stars_per_day": 9.885,
-      "language": "TypeScript",
-      "reason": "below cutoff",
-      "detail": "Ranked #42 by stars/day (9.885); cutoff is top 40"
-    },
-    {
-      "full_name": "espressif/esp-claw",
-      "html_url": "https://github.com/espressif/esp-claw",
-      "stargazers_count": 2469,
-      "age_days": 250.3,
-      "stars_per_day": 9.863,
-      "language": "C",
-      "reason": "below cutoff",
-      "detail": "Ranked #43 by stars/day (9.863); cutoff is top 40"
-    },
-    {
-      "full_name": "relai-ai/agent-eval-loop",
-      "html_url": "https://github.com/relai-ai/agent-eval-loop",
-      "stargazers_count": 402,
-      "age_days": 42.0,
-      "stars_per_day": 9.571,
-      "language": "Python",
-      "reason": "below cutoff",
-      "detail": "Ranked #44 by stars/day (9.571); cutoff is top 40"
-    },
-    {
-      "full_name": "OpenOSINT/OpenOSINT",
-      "html_url": "https://github.com/OpenOSINT/OpenOSINT",
-      "stargazers_count": 2124,
-      "age_days": 231.1,
-      "stars_per_day": 9.19,
-      "language": "Python",
-      "reason": "below cutoff",
-      "detail": "Ranked #45 by stars/day (9.19); cutoff is top 40"
-    },
-    {
-      "full_name": "useagenthq/useagent",
-      "html_url": "https://github.com/useagenthq/useagent",
-      "stargazers_count": 1026,
-      "age_days": 115.7,
-      "stars_per_day": 8.867,
-      "language": "TypeScript",
-      "reason": "below cutoff",
-      "detail": "Ranked #46 by stars/day (8.867); cutoff is top 40"
-    },
-    {
-      "full_name": "AML-memory/agent-memory-leaderboard",
-      "html_url": "https://github.com/AML-memory/agent-memory-leaderboard",
-      "stargazers_count": 1306,
-      "age_days": 147.3,
-      "stars_per_day": 8.864,
-      "language": "Python",
-      "reason": "below cutoff",
-      "detail": "Ranked #47 by stars/day (8.864); cutoff is top 40"
-    },
-    {
-      "full_name": "uber/ADR",
-      "html_url": "https://github.com/uber/ADR",
-      "stargazers_count": 2192,
-      "age_days": 247.8,
-      "stars_per_day": 8.844,
-      "language": "Python",
-      "reason": "below cutoff",
-      "detail": "Ranked #48 by stars/day (8.844); cutoff is top 40"
-    },
-    {
-      "full_name": "arcboxlabs/arcbox",
-      "html_url": "https://github.com/arcboxlabs/arcbox",
-      "stargazers_count": 3105,
-      "age_days": 353.0,
-      "stars_per_day": 8.796,
-      "language": "Rust",
-      "reason": "below cutoff",
-      "detail": "Ranked #49 by stars/day (8.796); cutoff is top 40"
-    },
-    {
-      "full_name": "0xMassi/webclaw",
-      "html_url": "https://github.com/0xMassi/webclaw",
-      "stargazers_count": 2521,
-      "age_days": 287.9,
-      "stars_per_day": 8.758,
-      "language": "Rust",
-      "reason": "below cutoff",
-      "detail": "Ranked #50 by stars/day (8.758); cutoff is top 40"
-    },
-    {
-      "full_name": "nitrocloudofficial/nitrostack",
-      "html_url": "https://github.com/nitrocloudofficial/nitrostack",
-      "stargazers_count": 2561,
-      "age_days": 295.3,
-      "stars_per_day": 8.672,
-      "language": "TypeScript",
-      "reason": "below cutoff",
-      "detail": "Ranked #51 by stars/day (8.672); cutoff is top 40"
-    },
-    {
-      "full_name": "tartini-ai/agent-traffic-analytics",
-      "html_url": "https://github.com/tartini-ai/agent-traffic-analytics",
-      "stargazers_count": 337,
-      "age_days": 39.9,
-      "stars_per_day": 8.436,
-      "language": "Python",
-      "reason": "below cutoff",
-      "detail": "Ranked #52 by stars/day (8.436); cutoff is top 40"
-    },
-    {
-      "full_name": "okf-memory/okf-agent-memory",
-      "html_url": "https://github.com/okf-memory/okf-agent-memory",
-      "stargazers_count": 905,
-      "age_days": 108.7,
-      "stars_per_day": 8.325,
-      "language": "Go",
-      "reason": "below cutoff",
-      "detail": "Ranked #53 by stars/day (8.325); cutoff is top 40"
-    },
-    {
-      "full_name": "Nexting-ai/nexting",
-      "html_url": "https://github.com/Nexting-ai/nexting",
-      "stargazers_count": 2321,
-      "age_days": 288.3,
-      "stars_per_day": 8.052,
-      "language": "TypeScript",
-      "reason": "below cutoff",
-      "detail": "Ranked #54 by stars/day (8.052); cutoff is top 40"
-    },
-    {
-      "full_name": "earendil-works/gondolin",
-      "html_url": "https://github.com/earendil-works/gondolin",
-      "stargazers_count": 2599,
-      "age_days": 323.1,
-      "stars_per_day": 8.044,
-      "language": "Rust",
-      "reason": "below cutoff",
-      "detail": "Ranked #55 by stars/day (8.044); cutoff is top 40"
-    },
-    {
-      "full_name": "LetsFG/LetsFG",
-      "html_url": "https://github.com/LetsFG/LetsFG",
-      "stargazers_count": 2348,
-      "age_days": 297.1,
-      "stars_per_day": 7.902,
-      "language": "Python",
-      "reason": "below cutoff",
-      "detail": "Ranked #56 by stars/day (7.902); cutoff is top 40"
-    },
-    {
-      "full_name": "zhitongblog/solomd",
-      "html_url": "https://github.com/zhitongblog/solomd",
-      "stargazers_count": 1996,
-      "age_days": 259.4,
-      "stars_per_day": 7.694,
-      "language": "TypeScript",
-      "reason": "below cutoff",
-      "detail": "Ranked #57 by stars/day (7.694); cutoff is top 40"
-    },
-    {
-      "full_name": "joeynyc/hermes-hudui",
-      "html_url": "https://github.com/joeynyc/hermes-hudui",
-      "stargazers_count": 1876,
-      "age_days": 258.6,
-      "stars_per_day": 7.255,
-      "language": "Python",
-      "reason": "below cutoff",
-      "detail": "Ranked #58 by stars/day (7.255); cutoff is top 40"
-    },
-    {
-      "full_name": "vmoranv/jshookmcp",
-      "html_url": "https://github.com/vmoranv/jshookmcp",
-      "stargazers_count": 2181,
-      "age_days": 304.9,
-      "stars_per_day": 7.152,
-      "language": "TypeScript",
-      "reason": "below cutoff",
-      "detail": "Ranked #59 by stars/day (7.152); cutoff is top 40"
-    },
-    {
       "full_name": "Mcp-Brasil/mcp-brasil",
       "html_url": "https://github.com/Mcp-Brasil/mcp-brasil",
       "stargazers_count": 1907,
@@ -506,17 +306,17 @@
       "stars_per_day": 6.996,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #60 by stars/day (6.996); cutoff is top 40"
+      "detail": "Ranked #61 by stars/day (6.996); cutoff is top 60"
     },
     {
       "full_name": "alibaba/skill-up",
       "html_url": "https://github.com/alibaba/skill-up",
       "stargazers_count": 1591,
       "age_days": 228.2,
-      "stars_per_day": 6.973,
+      "stars_per_day": 6.972,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #61 by stars/day (6.973); cutoff is top 40"
+      "detail": "Ranked #62 by stars/day (6.972); cutoff is top 60"
     },
     {
       "full_name": "eugene1g/agent-safehouse",
@@ -526,37 +326,37 @@
       "stars_per_day": 6.933,
       "language": "Shell",
       "reason": "below cutoff",
-      "detail": "Ranked #62 by stars/day (6.933); cutoff is top 40"
+      "detail": "Ranked #63 by stars/day (6.933); cutoff is top 60"
     },
     {
       "full_name": "KIvanow/sessionly",
       "html_url": "https://github.com/KIvanow/sessionly",
       "stargazers_count": 275,
       "age_days": 39.9,
-      "stars_per_day": 6.891,
+      "stars_per_day": 6.888,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #63 by stars/day (6.891); cutoff is top 40"
+      "detail": "Ranked #64 by stars/day (6.888); cutoff is top 60"
     },
     {
       "full_name": "anteloc/ldraw-nova",
       "html_url": "https://github.com/anteloc/ldraw-nova",
       "stargazers_count": 624,
-      "age_days": 90.8,
-      "stars_per_day": 6.869,
+      "age_days": 90.9,
+      "stars_per_day": 6.868,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #64 by stars/day (6.869); cutoff is top 40"
+      "detail": "Ranked #65 by stars/day (6.868); cutoff is top 60"
     },
     {
       "full_name": "abacusai/abacusai-bot",
       "html_url": "https://github.com/abacusai/abacusai-bot",
       "stargazers_count": 704,
       "age_days": 103.3,
-      "stars_per_day": 6.815,
+      "stars_per_day": 6.814,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #65 by stars/day (6.815); cutoff is top 40"
+      "detail": "Ranked #66 by stars/day (6.814); cutoff is top 60"
     },
     {
       "full_name": "ongridio/ongrid",
@@ -566,37 +366,37 @@
       "stars_per_day": 6.334,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #66 by stars/day (6.334); cutoff is top 40"
+      "detail": "Ranked #67 by stars/day (6.334); cutoff is top 60"
     },
     {
       "full_name": "fujibee/agmsg",
       "html_url": "https://github.com/fujibee/agmsg",
       "stargazers_count": 1633,
-      "age_days": 264.7,
+      "age_days": 264.8,
       "stars_per_day": 6.168,
       "language": "Shell",
       "reason": "below cutoff",
-      "detail": "Ranked #67 by stars/day (6.168); cutoff is top 40"
+      "detail": "Ranked #68 by stars/day (6.168); cutoff is top 60"
     },
     {
       "full_name": "Xu123-Bob/Baize",
       "html_url": "https://github.com/Xu123-Bob/Baize",
       "stargazers_count": 619,
       "age_days": 102.4,
-      "stars_per_day": 6.046,
+      "stars_per_day": 6.045,
       "language": "JavaScript",
       "reason": "below cutoff",
-      "detail": "Ranked #68 by stars/day (6.046); cutoff is top 40"
+      "detail": "Ranked #69 by stars/day (6.045); cutoff is top 60"
     },
     {
       "full_name": "RooAGI/agent-supervisor",
       "html_url": "https://github.com/RooAGI/agent-supervisor",
       "stargazers_count": 631,
       "age_days": 105.9,
-      "stars_per_day": 5.959,
+      "stars_per_day": 5.958,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #69 by stars/day (5.959); cutoff is top 40"
+      "detail": "Ranked #70 by stars/day (5.958); cutoff is top 60"
     },
     {
       "full_name": "TIGER-AI-Lab/ClawBench",
@@ -606,37 +406,37 @@
       "stars_per_day": 5.58,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #70 by stars/day (5.58); cutoff is top 40"
+      "detail": "Ranked #71 by stars/day (5.58); cutoff is top 60"
     },
     {
       "full_name": "Jwuthri/Tracely-ai",
       "html_url": "https://github.com/Jwuthri/Tracely-ai",
       "stargazers_count": 1117,
       "age_days": 202.9,
-      "stars_per_day": 5.505,
+      "stars_per_day": 5.504,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #71 by stars/day (5.505); cutoff is top 40"
+      "detail": "Ranked #72 by stars/day (5.504); cutoff is top 60"
     },
     {
       "full_name": "Entelligence-AI/agentplay",
       "html_url": "https://github.com/Entelligence-AI/agentplay",
       "stargazers_count": 383,
       "age_days": 70.2,
-      "stars_per_day": 5.454,
+      "stars_per_day": 5.453,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #72 by stars/day (5.454); cutoff is top 40"
+      "detail": "Ranked #73 by stars/day (5.453); cutoff is top 60"
     },
     {
       "full_name": "ClickHouse/loom",
       "html_url": "https://github.com/ClickHouse/loom",
       "stargazers_count": 395,
       "age_days": 76.1,
-      "stars_per_day": 5.193,
+      "stars_per_day": 5.192,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #73 by stars/day (5.193); cutoff is top 40"
+      "detail": "Ranked #74 by stars/day (5.192); cutoff is top 60"
     },
     {
       "full_name": "rivet-dev/agents",
@@ -646,17 +446,17 @@
       "stars_per_day": 5.054,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #74 by stars/day (5.054); cutoff is top 40"
+      "detail": "Ranked #75 by stars/day (5.054); cutoff is top 60"
     },
     {
       "full_name": "tastyeffectco/sandboxd",
       "html_url": "https://github.com/tastyeffectco/sandboxd",
       "stargazers_count": 1012,
       "age_days": 202.8,
-      "stars_per_day": 4.99,
+      "stars_per_day": 4.989,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #75 by stars/day (4.99); cutoff is top 40"
+      "detail": "Ranked #76 by stars/day (4.989); cutoff is top 60"
     },
     {
       "full_name": "raindrop-ai/workshop",
@@ -666,17 +466,17 @@
       "stars_per_day": 4.818,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #76 by stars/day (4.818); cutoff is top 40"
+      "detail": "Ranked #77 by stars/day (4.818); cutoff is top 60"
     },
     {
       "full_name": "agentrail-co/software-factory",
       "html_url": "https://github.com/agentrail-co/software-factory",
       "stargazers_count": 140,
       "age_days": 31.2,
-      "stars_per_day": 4.489,
+      "stars_per_day": 4.487,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #77 by stars/day (4.489); cutoff is top 40"
+      "detail": "Ranked #78 by stars/day (4.487); cutoff is top 60"
     },
     {
       "full_name": "zjunlp/SkillNet",
@@ -686,17 +486,17 @@
       "stars_per_day": 4.29,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #78 by stars/day (4.29); cutoff is top 40"
+      "detail": "Ranked #79 by stars/day (4.29); cutoff is top 60"
     },
     {
       "full_name": "mendotaAI/nacra",
       "html_url": "https://github.com/mendotaAI/nacra",
       "stargazers_count": 87,
       "age_days": 20.7,
-      "stars_per_day": 4.209,
+      "stars_per_day": 4.206,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #79 by stars/day (4.209); cutoff is top 40"
+      "detail": "Ranked #80 by stars/day (4.206); cutoff is top 60"
     },
     {
       "full_name": "w8123/EnterpriseAgentFramework",
@@ -706,17 +506,17 @@
       "stars_per_day": 4.14,
       "language": "Java",
       "reason": "below cutoff",
-      "detail": "Ranked #80 by stars/day (4.14); cutoff is top 40"
+      "detail": "Ranked #81 by stars/day (4.14); cutoff is top 60"
     },
     {
       "full_name": "crow-hq/llm-wiki-v2",
       "html_url": "https://github.com/crow-hq/llm-wiki-v2",
       "stargazers_count": 365,
       "age_days": 89.8,
-      "stars_per_day": 4.066,
+      "stars_per_day": 4.065,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #81 by stars/day (4.066); cutoff is top 40"
+      "detail": "Ranked #82 by stars/day (4.065); cutoff is top 60"
     },
     {
       "full_name": "PrismorSec/prismor",
@@ -726,17 +526,17 @@
       "stars_per_day": 4.008,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #82 by stars/day (4.008); cutoff is top 40"
+      "detail": "Ranked #83 by stars/day (4.008); cutoff is top 60"
     },
     {
       "full_name": "riponcm/projectmem",
       "html_url": "https://github.com/riponcm/projectmem",
       "stargazers_count": 904,
-      "age_days": 227.7,
+      "age_days": 227.8,
       "stars_per_day": 3.969,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #83 by stars/day (3.969); cutoff is top 40"
+      "detail": "Ranked #84 by stars/day (3.969); cutoff is top 60"
     },
     {
       "full_name": "kody-hq/kody",
@@ -746,57 +546,57 @@
       "stars_per_day": 3.948,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #84 by stars/day (3.948); cutoff is top 40"
+      "detail": "Ranked #85 by stars/day (3.948); cutoff is top 60"
     },
     {
       "full_name": "rlaope/deepseek-bot",
       "html_url": "https://github.com/rlaope/deepseek-bot",
       "stargazers_count": 306,
-      "age_days": 78.2,
-      "stars_per_day": 3.911,
+      "age_days": 78.3,
+      "stars_per_day": 3.91,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #85 by stars/day (3.911); cutoff is top 40"
+      "detail": "Ranked #86 by stars/day (3.91); cutoff is top 60"
     },
     {
       "full_name": "Pal-AI-Lab/Cortico",
       "html_url": "https://github.com/Pal-AI-Lab/Cortico",
       "stargazers_count": 397,
-      "age_days": 101.5,
-      "stars_per_day": 3.91,
+      "age_days": 101.6,
+      "stars_per_day": 3.909,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #86 by stars/day (3.91); cutoff is top 40"
+      "detail": "Ranked #87 by stars/day (3.909); cutoff is top 60"
     },
     {
       "full_name": "sandbaseai/sandbase-harness",
       "html_url": "https://github.com/sandbaseai/sandbase-harness",
       "stargazers_count": 643,
-      "age_days": 165.2,
+      "age_days": 165.3,
       "stars_per_day": 3.891,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #87 by stars/day (3.891); cutoff is top 40"
+      "detail": "Ranked #88 by stars/day (3.891); cutoff is top 60"
     },
     {
       "full_name": "shuxiachai/academic-commercialization-agent",
       "html_url": "https://github.com/shuxiachai/academic-commercialization-agent",
       "stargazers_count": 644,
       "age_days": 181.3,
-      "stars_per_day": 3.553,
+      "stars_per_day": 3.552,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #88 by stars/day (3.553); cutoff is top 40"
+      "detail": "Ranked #89 by stars/day (3.552); cutoff is top 60"
     },
     {
       "full_name": "KaelLee335/agent-evaluation-platform",
       "html_url": "https://github.com/KaelLee335/agent-evaluation-platform",
       "stargazers_count": 64,
-      "age_days": 18.3,
-      "stars_per_day": 3.489,
+      "age_days": 18.4,
+      "stars_per_day": 3.486,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #89 by stars/day (3.489); cutoff is top 40"
+      "detail": "Ranked #90 by stars/day (3.486); cutoff is top 60"
     },
     {
       "full_name": "AI45Lab/AgentDoG",
@@ -806,37 +606,37 @@
       "stars_per_day": 3.447,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #90 by stars/day (3.447); cutoff is top 40"
+      "detail": "Ranked #91 by stars/day (3.447); cutoff is top 60"
     },
     {
       "full_name": "RoversX/ThinkTerm",
       "html_url": "https://github.com/RoversX/ThinkTerm",
       "stargazers_count": 286,
-      "age_days": 83.0,
+      "age_days": 83.1,
       "stars_per_day": 3.444,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #91 by stars/day (3.444); cutoff is top 40"
+      "detail": "Ranked #92 by stars/day (3.444); cutoff is top 60"
     },
     {
       "full_name": "boxd-sh/self-host",
       "html_url": "https://github.com/boxd-sh/self-host",
       "stargazers_count": 210,
       "age_days": 62.7,
-      "stars_per_day": 3.349,
+      "stars_per_day": 3.348,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #92 by stars/day (3.349); cutoff is top 40"
+      "detail": "Ranked #93 by stars/day (3.348); cutoff is top 60"
     },
     {
       "full_name": "sherwinvishesh/OpenGSO",
       "html_url": "https://github.com/sherwinvishesh/OpenGSO",
       "stargazers_count": 365,
-      "age_days": 110.5,
-      "stars_per_day": 3.302,
+      "age_days": 110.6,
+      "stars_per_day": 3.301,
       "language": "JavaScript",
       "reason": "below cutoff",
-      "detail": "Ranked #93 by stars/day (3.302); cutoff is top 40"
+      "detail": "Ranked #94 by stars/day (3.301); cutoff is top 60"
     },
     {
       "full_name": "harbor-framework/terminal-bench-science",
@@ -846,7 +646,7 @@
       "stars_per_day": 3.217,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #94 by stars/day (3.217); cutoff is top 40"
+      "detail": "Ranked #95 by stars/day (3.217); cutoff is top 60"
     },
     {
       "full_name": "getkern/kern",
@@ -856,17 +656,17 @@
       "stars_per_day": 3.182,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #95 by stars/day (3.182); cutoff is top 40"
+      "detail": "Ranked #96 by stars/day (3.182); cutoff is top 60"
     },
     {
       "full_name": "416rehman/DeepZero",
       "html_url": "https://github.com/416rehman/DeepZero",
       "stargazers_count": 801,
       "age_days": 260.5,
-      "stars_per_day": 3.075,
+      "stars_per_day": 3.074,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #96 by stars/day (3.075); cutoff is top 40"
+      "detail": "Ranked #97 by stars/day (3.074); cutoff is top 60"
     },
     {
       "full_name": "overmind-core/overmind",
@@ -876,7 +676,7 @@
       "stars_per_day": 3.033,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #97 by stars/day (3.033); cutoff is top 40"
+      "detail": "Ranked #98 by stars/day (3.033); cutoff is top 60"
     },
     {
       "full_name": "MaxFreedomPollard/Compartment",
@@ -886,17 +686,17 @@
       "stars_per_day": 3.012,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #98 by stars/day (3.012); cutoff is top 40"
+      "detail": "Ranked #99 by stars/day (3.012); cutoff is top 60"
     },
     {
       "full_name": "HelpCode-ai/anythingmcp",
       "html_url": "https://github.com/HelpCode-ai/anythingmcp",
       "stargazers_count": 893,
       "age_days": 298.1,
-      "stars_per_day": 2.996,
+      "stars_per_day": 2.995,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #99 by stars/day (2.996); cutoff is top 40"
+      "detail": "Ranked #100 by stars/day (2.995); cutoff is top 60"
     },
     {
       "full_name": "microsoft/Resource2Skill",
@@ -906,7 +706,7 @@
       "stars_per_day": 2.953,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #100 by stars/day (2.953); cutoff is top 40"
+      "detail": "Ranked #101 by stars/day (2.953); cutoff is top 60"
     },
     {
       "full_name": "swarmclawai/swarmvault",
@@ -916,37 +716,37 @@
       "stars_per_day": 2.869,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #101 by stars/day (2.869); cutoff is top 40"
+      "detail": "Ranked #102 by stars/day (2.869); cutoff is top 60"
     },
     {
       "full_name": "secureagentics/Adrian-OSS",
       "html_url": "https://github.com/secureagentics/Adrian-OSS",
       "stargazers_count": 616,
-      "age_days": 225.6,
+      "age_days": 225.7,
       "stars_per_day": 2.73,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #102 by stars/day (2.73); cutoff is top 40"
+      "detail": "Ranked #103 by stars/day (2.73); cutoff is top 60"
     },
     {
       "full_name": "agentic-os-org/ANOLISA",
       "html_url": "https://github.com/agentic-os-org/ANOLISA",
       "stargazers_count": 708,
       "age_days": 268.3,
-      "stars_per_day": 2.639,
+      "stars_per_day": 2.638,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #103 by stars/day (2.639); cutoff is top 40"
+      "detail": "Ranked #104 by stars/day (2.638); cutoff is top 60"
     },
     {
       "full_name": "comet-ml/opik-openclaw",
       "html_url": "https://github.com/comet-ml/opik-openclaw",
       "stargazers_count": 724,
       "age_days": 295.8,
-      "stars_per_day": 2.448,
+      "stars_per_day": 2.447,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #104 by stars/day (2.448); cutoff is top 40"
+      "detail": "Ranked #105 by stars/day (2.447); cutoff is top 60"
     },
     {
       "full_name": "jaylfc/taOS",
@@ -956,7 +756,7 @@
       "stars_per_day": 2.424,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #105 by stars/day (2.424); cutoff is top 40"
+      "detail": "Ranked #106 by stars/day (2.424); cutoff is top 60"
     },
     {
       "full_name": "swarmclawai/swarmclaw",
@@ -966,7 +766,7 @@
       "stars_per_day": 2.379,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #106 by stars/day (2.379); cutoff is top 40"
+      "detail": "Ranked #107 by stars/day (2.379); cutoff is top 60"
     },
     {
       "full_name": "multikernel/sandlock",
@@ -976,7 +776,7 @@
       "stars_per_day": 2.343,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #107 by stars/day (2.343); cutoff is top 40"
+      "detail": "Ranked #108 by stars/day (2.343); cutoff is top 60"
     },
     {
       "full_name": "nudgebee/nudgebee",
@@ -986,47 +786,47 @@
       "stars_per_day": 2.28,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #108 by stars/day (2.28); cutoff is top 40"
+      "detail": "Ranked #109 by stars/day (2.28); cutoff is top 60"
     },
     {
       "full_name": "cubeplexai/cubeplex",
       "html_url": "https://github.com/cubeplexai/cubeplex",
       "stargazers_count": 628,
       "age_days": 294.2,
-      "stars_per_day": 2.135,
+      "stars_per_day": 2.134,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #109 by stars/day (2.135); cutoff is top 40"
+      "detail": "Ranked #110 by stars/day (2.134); cutoff is top 60"
     },
     {
       "full_name": "awslabs/uaef",
       "html_url": "https://github.com/awslabs/uaef",
       "stargazers_count": 204,
-      "age_days": 98.8,
+      "age_days": 98.9,
       "stars_per_day": 2.064,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #110 by stars/day (2.064); cutoff is top 40"
+      "detail": "Ranked #111 by stars/day (2.064); cutoff is top 60"
     },
     {
       "full_name": "SirAllap/agentglass",
       "html_url": "https://github.com/SirAllap/agentglass",
       "stargazers_count": 351,
-      "age_days": 171.5,
+      "age_days": 171.6,
       "stars_per_day": 2.046,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #111 by stars/day (2.046); cutoff is top 40"
+      "detail": "Ranked #112 by stars/day (2.046); cutoff is top 60"
     },
     {
       "full_name": "atomicstrata/atomicmemory",
       "html_url": "https://github.com/atomicstrata/atomicmemory",
       "stargazers_count": 447,
-      "age_days": 219.3,
+      "age_days": 219.4,
       "stars_per_day": 2.038,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #112 by stars/day (2.038); cutoff is top 40"
+      "detail": "Ranked #113 by stars/day (2.038); cutoff is top 60"
     },
     {
       "full_name": "jfrog/boost",
@@ -1036,7 +836,7 @@
       "stars_per_day": 1.899,
       "language": "Shell",
       "reason": "below cutoff",
-      "detail": "Ranked #113 by stars/day (1.899); cutoff is top 40"
+      "detail": "Ranked #114 by stars/day (1.899); cutoff is top 60"
     },
     {
       "full_name": "modelstudioai/cli",
@@ -1046,27 +846,27 @@
       "stars_per_day": 1.876,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #114 by stars/day (1.876); cutoff is top 40"
+      "detail": "Ranked #115 by stars/day (1.876); cutoff is top 60"
     },
     {
       "full_name": "adithyan-ak/AgentHound",
       "html_url": "https://github.com/adithyan-ak/AgentHound",
       "stargazers_count": 477,
-      "age_days": 261.7,
+      "age_days": 261.8,
       "stars_per_day": 1.822,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #115 by stars/day (1.822); cutoff is top 40"
+      "detail": "Ranked #116 by stars/day (1.822); cutoff is top 60"
     },
     {
       "full_name": "neo4j-labs/agent-memory",
       "html_url": "https://github.com/neo4j-labs/agent-memory",
       "stargazers_count": 630,
-      "age_days": 350.6,
+      "age_days": 350.7,
       "stars_per_day": 1.797,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #116 by stars/day (1.797); cutoff is top 40"
+      "detail": "Ranked #117 by stars/day (1.797); cutoff is top 60"
     },
     {
       "full_name": "gioblu/NPC-Forge",
@@ -1076,17 +876,17 @@
       "stars_per_day": 1.765,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #117 by stars/day (1.765); cutoff is top 40"
+      "detail": "Ranked #118 by stars/day (1.765); cutoff is top 60"
     },
     {
       "full_name": "openJiuwen-ai/agent-memory",
       "html_url": "https://github.com/openJiuwen-ai/agent-memory",
       "stargazers_count": 326,
       "age_days": 188.5,
-      "stars_per_day": 1.73,
+      "stars_per_day": 1.729,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #118 by stars/day (1.73); cutoff is top 40"
+      "detail": "Ranked #119 by stars/day (1.729); cutoff is top 60"
     },
     {
       "full_name": "galfrevn/apollo",
@@ -1096,27 +896,27 @@
       "stars_per_day": 1.718,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #119 by stars/day (1.718); cutoff is top 40"
+      "detail": "Ranked #120 by stars/day (1.718); cutoff is top 60"
     },
     {
       "full_name": "VasiHemanth/tokentelemetry",
       "html_url": "https://github.com/VasiHemanth/tokentelemetry",
       "stargazers_count": 398,
-      "age_days": 243.3,
-      "stars_per_day": 1.636,
+      "age_days": 243.4,
+      "stars_per_day": 1.635,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #120 by stars/day (1.636); cutoff is top 40"
+      "detail": "Ranked #121 by stars/day (1.635); cutoff is top 60"
     },
     {
       "full_name": "Kohaku-Lab/KohakuTerrarium",
       "html_url": "https://github.com/Kohaku-Lab/KohakuTerrarium",
       "stargazers_count": 567,
       "age_days": 346.9,
-      "stars_per_day": 1.635,
+      "stars_per_day": 1.634,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #121 by stars/day (1.635); cutoff is top 40"
+      "detail": "Ranked #122 by stars/day (1.634); cutoff is top 60"
     },
     {
       "full_name": "Brain0-ai/brain0",
@@ -1126,7 +926,7 @@
       "stars_per_day": 1.591,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #122 by stars/day (1.591); cutoff is top 40"
+      "detail": "Ranked #123 by stars/day (1.591); cutoff is top 60"
     },
     {
       "full_name": "anolilab/lunora",
@@ -1136,17 +936,17 @@
       "stars_per_day": 1.5,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #123 by stars/day (1.5); cutoff is top 40"
+      "detail": "Ranked #124 by stars/day (1.5); cutoff is top 60"
     },
     {
       "full_name": "Arvo-AI/aurora",
       "html_url": "https://github.com/Arvo-AI/aurora",
       "stargazers_count": 496,
       "age_days": 335.0,
-      "stars_per_day": 1.481,
+      "stars_per_day": 1.48,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #124 by stars/day (1.481); cutoff is top 40"
+      "detail": "Ranked #125 by stars/day (1.48); cutoff is top 60"
     },
     {
       "full_name": "togethercomputer/hurdle",
@@ -1156,17 +956,17 @@
       "stars_per_day": 1.472,
       "language": "JavaScript",
       "reason": "below cutoff",
-      "detail": "Ranked #125 by stars/day (1.472); cutoff is top 40"
+      "detail": "Ranked #126 by stars/day (1.472); cutoff is top 60"
     },
     {
       "full_name": "mezmo/aura",
       "html_url": "https://github.com/mezmo/aura",
       "stargazers_count": 420,
       "age_days": 295.7,
-      "stars_per_day": 1.421,
+      "stars_per_day": 1.42,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #126 by stars/day (1.421); cutoff is top 40"
+      "detail": "Ranked #127 by stars/day (1.42); cutoff is top 60"
     },
     {
       "full_name": "vivekchand/clawmetry",
@@ -1176,7 +976,7 @@
       "stars_per_day": 1.414,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #127 by stars/day (1.414); cutoff is top 40"
+      "detail": "Ranked #128 by stars/day (1.414); cutoff is top 60"
     },
     {
       "full_name": "openlayer-ai/jevals",
@@ -1186,7 +986,7 @@
       "stars_per_day": 1.365,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #128 by stars/day (1.365); cutoff is top 40"
+      "detail": "Ranked #129 by stars/day (1.365); cutoff is top 60"
     },
     {
       "full_name": "GenAI-Security-Project/agent-control-standard",
@@ -1196,7 +996,7 @@
       "stars_per_day": 1.223,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #129 by stars/day (1.223); cutoff is top 40"
+      "detail": "Ranked #130 by stars/day (1.223); cutoff is top 60"
     },
     {
       "full_name": "zenml-io/kitaru",
@@ -1206,7 +1006,7 @@
       "stars_per_day": 1.171,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #130 by stars/day (1.171); cutoff is top 40"
+      "detail": "Ranked #131 by stars/day (1.171); cutoff is top 60"
     },
     {
       "full_name": "ZSeven-W/dsh-noema",
@@ -1216,7 +1016,7 @@
       "stars_per_day": 1.152,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #131 by stars/day (1.152); cutoff is top 40"
+      "detail": "Ranked #132 by stars/day (1.152); cutoff is top 60"
     },
     {
       "full_name": "MemTensor/MemOS-Cloud-OpenClaw-Plugin",
@@ -1226,7 +1026,7 @@
       "stars_per_day": 1.151,
       "language": "JavaScript",
       "reason": "below cutoff",
-      "detail": "Ranked #132 by stars/day (1.151); cutoff is top 40"
+      "detail": "Ranked #133 by stars/day (1.151); cutoff is top 60"
     },
     {
       "full_name": "AI45Lab/OpenART",
@@ -1236,17 +1036,17 @@
       "stars_per_day": 1.101,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #133 by stars/day (1.101); cutoff is top 40"
+      "detail": "Ranked #134 by stars/day (1.101); cutoff is top 60"
     },
     {
       "full_name": "grafana/agento11y",
       "html_url": "https://github.com/grafana/agento11y",
       "stargazers_count": 293,
-      "age_days": 266.7,
+      "age_days": 266.8,
       "stars_per_day": 1.098,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #134 by stars/day (1.098); cutoff is top 40"
+      "detail": "Ranked #135 by stars/day (1.098); cutoff is top 60"
     },
     {
       "full_name": "Siddhant-K-code/agent-trace",
@@ -1256,7 +1056,7 @@
       "stars_per_day": 1.084,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #135 by stars/day (1.084); cutoff is top 40"
+      "detail": "Ranked #136 by stars/day (1.084); cutoff is top 60"
     },
     {
       "full_name": "Ariestar/sivtr",
@@ -1266,17 +1066,17 @@
       "stars_per_day": 1.056,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #136 by stars/day (1.056); cutoff is top 40"
+      "detail": "Ranked #137 by stars/day (1.056); cutoff is top 60"
     },
     {
       "full_name": "api7/aisix",
       "html_url": "https://github.com/api7/aisix",
       "stargazers_count": 256,
-      "age_days": 250.4,
+      "age_days": 250.5,
       "stars_per_day": 1.022,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #137 by stars/day (1.022); cutoff is top 40"
+      "detail": "Ranked #138 by stars/day (1.022); cutoff is top 60"
     },
     {
       "full_name": "diqierjia/StrataGate-AgentMemory",
@@ -1286,7 +1086,7 @@
       "stars_per_day": 0.926,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #138 by stars/day (0.926); cutoff is top 40"
+      "detail": "Ranked #139 by stars/day (0.926); cutoff is top 60"
     },
     {
       "full_name": "Tongyi-MAI/MAI-Gym",
@@ -1296,7 +1096,7 @@
       "stars_per_day": 0.9,
       "language": "HTML",
       "reason": "below cutoff",
-      "detail": "Ranked #139 by stars/day (0.9); cutoff is top 40"
+      "detail": "Ranked #140 by stars/day (0.9); cutoff is top 60"
     },
     {
       "full_name": "vercel-labs/agent-eval",
@@ -1306,7 +1106,7 @@
       "stars_per_day": 0.867,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #140 by stars/day (0.867); cutoff is top 40"
+      "detail": "Ranked #141 by stars/day (0.867); cutoff is top 60"
     },
     {
       "full_name": "runtm-ai/runtm",
@@ -1316,17 +1116,17 @@
       "stars_per_day": 0.863,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #141 by stars/day (0.863); cutoff is top 40"
+      "detail": "Ranked #142 by stars/day (0.863); cutoff is top 60"
     },
     {
       "full_name": "AI-Safety-Institute/transect",
       "html_url": "https://github.com/AI-Safety-Institute/transect",
       "stargazers_count": 86,
-      "age_days": 105.0,
+      "age_days": 105.1,
       "stars_per_day": 0.819,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #142 by stars/day (0.819); cutoff is top 40"
+      "detail": "Ranked #143 by stars/day (0.819); cutoff is top 60"
     },
     {
       "full_name": "inoio/agents-sandbox",
@@ -1336,7 +1136,7 @@
       "stars_per_day": 0.814,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #143 by stars/day (0.814); cutoff is top 40"
+      "detail": "Ranked #144 by stars/day (0.814); cutoff is top 60"
     },
     {
       "full_name": "archie-judd/agent-sandbox.nix",
@@ -1346,7 +1146,7 @@
       "stars_per_day": 0.796,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #144 by stars/day (0.796); cutoff is top 40"
+      "detail": "Ranked #145 by stars/day (0.796); cutoff is top 60"
     },
     {
       "full_name": "dwarkeshsp/clocktower",
@@ -1356,7 +1156,7 @@
       "stars_per_day": 0.795,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #145 by stars/day (0.795); cutoff is top 40"
+      "detail": "Ranked #146 by stars/day (0.795); cutoff is top 60"
     },
     {
       "full_name": "portyu9/qa-automation-ai-agent-evals",
@@ -1366,7 +1166,7 @@
       "stars_per_day": 0.72,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #146 by stars/day (0.72); cutoff is top 40"
+      "detail": "Ranked #147 by stars/day (0.72); cutoff is top 60"
     },
     {
       "full_name": "OWASP/www-project-agent-memory-guard",
@@ -1376,7 +1176,7 @@
       "stars_per_day": 0.717,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #147 by stars/day (0.717); cutoff is top 40"
+      "detail": "Ranked #148 by stars/day (0.717); cutoff is top 60"
     },
     {
       "full_name": "pullrun/pullrun",
@@ -1386,7 +1186,7 @@
       "stars_per_day": 0.714,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #148 by stars/day (0.714); cutoff is top 40"
+      "detail": "Ranked #149 by stars/day (0.714); cutoff is top 60"
     },
     {
       "full_name": "jolie-z/jobhunter-ai",
@@ -1396,27 +1196,27 @@
       "stars_per_day": 0.712,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #149 by stars/day (0.712); cutoff is top 40"
+      "detail": "Ranked #150 by stars/day (0.712); cutoff is top 60"
     },
     {
       "full_name": "DeepAgentLabs/agentic-evals",
       "html_url": "https://github.com/DeepAgentLabs/agentic-evals",
       "stargazers_count": 69,
-      "age_days": 101.3,
+      "age_days": 101.4,
       "stars_per_day": 0.681,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #150 by stars/day (0.681); cutoff is top 40"
+      "detail": "Ranked #151 by stars/day (0.681); cutoff is top 60"
     },
     {
       "full_name": "ZJU-REAL/ageval",
       "html_url": "https://github.com/ZJU-REAL/ageval",
       "stargazers_count": 96,
-      "age_days": 143.1,
+      "age_days": 143.2,
       "stars_per_day": 0.671,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #151 by stars/day (0.671); cutoff is top 40"
+      "detail": "Ranked #152 by stars/day (0.671); cutoff is top 60"
     },
     {
       "full_name": "hindsightai/agent-memory-benchmark",
@@ -1426,7 +1226,7 @@
       "stars_per_day": 0.634,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #152 by stars/day (0.634); cutoff is top 40"
+      "detail": "Ranked #153 by stars/day (0.634); cutoff is top 60"
     },
     {
       "full_name": "Margin-Lab/evals",
@@ -1436,7 +1236,7 @@
       "stars_per_day": 0.606,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #153 by stars/day (0.606); cutoff is top 40"
+      "detail": "Ranked #154 by stars/day (0.606); cutoff is top 60"
     },
     {
       "full_name": "AsherChenShi/agent-memory-hub",
@@ -1446,7 +1246,7 @@
       "stars_per_day": 0.597,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #154 by stars/day (0.597); cutoff is top 40"
+      "detail": "Ranked #155 by stars/day (0.597); cutoff is top 60"
     },
     {
       "full_name": "RapierCraftStudios/ForgeDock",
@@ -1456,7 +1256,7 @@
       "stars_per_day": 0.579,
       "language": "JavaScript",
       "reason": "below cutoff",
-      "detail": "Ranked #155 by stars/day (0.579); cutoff is top 40"
+      "detail": "Ranked #156 by stars/day (0.579); cutoff is top 60"
     },
     {
       "full_name": "cocoonstack/sandbox-operator",
@@ -1466,7 +1266,7 @@
       "stars_per_day": 0.545,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #156 by stars/day (0.545); cutoff is top 40"
+      "detail": "Ranked #157 by stars/day (0.545); cutoff is top 60"
     },
     {
       "full_name": "radimsem/remindb",
@@ -1476,17 +1276,17 @@
       "stars_per_day": 0.516,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #157 by stars/day (0.516); cutoff is top 40"
+      "detail": "Ranked #158 by stars/day (0.516); cutoff is top 60"
     },
     {
       "full_name": "litefuse/litefuse",
       "html_url": "https://github.com/litefuse/litefuse",
       "stargazers_count": 121,
       "age_days": 247.2,
-      "stars_per_day": 0.49,
+      "stars_per_day": 0.489,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #158 by stars/day (0.49); cutoff is top 40"
+      "detail": "Ranked #159 by stars/day (0.489); cutoff is top 60"
     },
     {
       "full_name": "nambok/mentedb",
@@ -1496,7 +1296,7 @@
       "stars_per_day": 0.486,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #159 by stars/day (0.486); cutoff is top 40"
+      "detail": "Ranked #160 by stars/day (0.486); cutoff is top 60"
     },
     {
       "full_name": "AgentEvalHQ/AgentEval",
@@ -1506,7 +1306,7 @@
       "stars_per_day": 0.465,
       "language": "C#",
       "reason": "below cutoff",
-      "detail": "Ranked #160 by stars/day (0.465); cutoff is top 40"
+      "detail": "Ranked #161 by stars/day (0.465); cutoff is top 60"
     },
     {
       "full_name": "YanpengQi7/ai-reliability-copilot",
@@ -1516,17 +1316,17 @@
       "stars_per_day": 0.349,
       "language": "TypeScript",
       "reason": "below cutoff",
-      "detail": "Ranked #161 by stars/day (0.349); cutoff is top 40"
+      "detail": "Ranked #162 by stars/day (0.349); cutoff is top 60"
     },
     {
       "full_name": "mtrnix/metronix-memory",
       "html_url": "https://github.com/mtrnix/metronix-memory",
       "stargazers_count": 108,
       "age_days": 315.3,
-      "stars_per_day": 0.343,
+      "stars_per_day": 0.342,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #162 by stars/day (0.343); cutoff is top 40"
+      "detail": "Ranked #163 by stars/day (0.342); cutoff is top 60"
     },
     {
       "full_name": "monte-carlo-data/mc-agent-toolkit",
@@ -1536,7 +1336,7 @@
       "stars_per_day": 0.326,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #163 by stars/day (0.326); cutoff is top 40"
+      "detail": "Ranked #164 by stars/day (0.326); cutoff is top 60"
     },
     {
       "full_name": "GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK",
@@ -1546,7 +1346,7 @@
       "stars_per_day": 0.314,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #164 by stars/day (0.314); cutoff is top 40"
+      "detail": "Ranked #165 by stars/day (0.314); cutoff is top 60"
     },
     {
       "full_name": "ewhauser/gbash",
@@ -1556,7 +1356,7 @@
       "stars_per_day": 0.212,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #165 by stars/day (0.212); cutoff is top 40"
+      "detail": "Ranked #166 by stars/day (0.212); cutoff is top 60"
     },
     {
       "full_name": "fullsend-ai/agent-eval-harness",
@@ -1566,7 +1366,7 @@
       "stars_per_day": 0.193,
       "language": "Python",
       "reason": "below cutoff",
-      "detail": "Ranked #166 by stars/day (0.193); cutoff is top 40"
+      "detail": "Ranked #167 by stars/day (0.193); cutoff is top 60"
     },
     {
       "full_name": "Azure/kars",
@@ -1576,7 +1376,7 @@
       "stars_per_day": 0.178,
       "language": "Rust",
       "reason": "below cutoff",
-      "detail": "Ranked #167 by stars/day (0.178); cutoff is top 40"
+      "detail": "Ranked #168 by stars/day (0.178); cutoff is top 60"
     },
     {
       "full_name": "schmitthub/clawker",
@@ -1586,7 +1386,7 @@
       "stars_per_day": 0.174,
       "language": "Go",
       "reason": "below cutoff",
-      "detail": "Ranked #168 by stars/day (0.174); cutoff is top 40"
+      "detail": "Ranked #169 by stars/day (0.174); cutoff is top 60"
     }
   ]
 }
