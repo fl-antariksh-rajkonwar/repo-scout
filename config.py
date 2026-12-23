@@ -14,6 +14,7 @@ GITHUB_CACHE_DIR = CACHE_DIR / "github"
 LLM_CACHE_DIR = CACHE_DIR / "llm"
 TEARDOWNS_DIR = DATA_DIR / "teardowns"
 
+RUN_DATE_PATH = DATA_DIR / "run_date.json"
 RAW_REPOS_PATH = DATA_DIR / "raw_repos.json"
 STAR_HISTORY_TEST_PATH = DATA_DIR / "star_history_test.json"
 FILTERED_REPOS_PATH = DATA_DIR / "filtered_repos.json"

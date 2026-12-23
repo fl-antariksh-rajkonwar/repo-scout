@@ -13,6 +13,7 @@ from typing import Any
 
 import config
 from github_client import GitHubClient, GitHubClientError
+from run_state import get_run_time
 
 
 def _strip_repo(item: dict[str, Any], category: str, query: str) -> dict[str, Any]:
@@ -108,7 +109,8 @@ def run_stage1() -> dict[str, Any]:
     if not client.has_token:
         print("WARNING: GITHUB_TOKEN is not set in .env. Running unauthenticated (10 search req/min, 60 core req/hr).")
 
-    today = datetime.now(timezone.utc).date()
+    run_time = get_run_time()
+    today = run_time.date()
     created_after = (today - timedelta(days=config.CREATED_WITHIN_DAYS)).isoformat()
     pushed_after = (today - timedelta(days=config.PUSHED_WITHIN_DAYS)).isoformat()
     common_filter = (
@@ -190,7 +192,7 @@ def run_stage1() -> dict[str, Any]:
     star_history_test = _test_star_history(client, repos, sample_size=2)
 
     output = {
-        "generated_at": datetime.now(timezone.utc).isoformat(),
+        "generated_at": run_time.isoformat(),
         "date_window": {
             "created_after": created_after,
             "pushed_after": pushed_after,

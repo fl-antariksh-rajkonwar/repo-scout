@@ -18,6 +18,7 @@ import requests
 from dotenv import load_dotenv
 
 import config
+from sanitize import sanitize
 
 load_dotenv(config.BASE_DIR / ".env")
 
@@ -60,21 +61,23 @@ class GitHubClient:
         if wait > 0:
             time.sleep(wait)
 
-    def _sleep_for_rate_limit(self, response: requests.Response, attempt: int) -> None:
+    def _sleep_for_rate_limit(self, response: requests.Response, attempt: int) -> bool:
+        """Sleep until the limit resets. Return False if GitHub gave no reset time."""
         retry_after = response.headers.get("Retry-After")
+        reset_ts = response.headers.get("X-RateLimit-Reset")
+        remaining = response.headers.get("X-RateLimit-Remaining")
+        reset_known = True
         if retry_after and retry_after.isdigit():
-            wait_seconds = min(int(retry_after) + 1, 120)
+            wait_seconds = int(retry_after) + 1
+        elif remaining == "0" and reset_ts and reset_ts.isdigit():
+            wait_seconds = max(int(reset_ts) - int(time.time()) + 2, 1)
         else:
-            reset_ts = response.headers.get("X-RateLimit-Reset")
-            remaining = response.headers.get("X-RateLimit-Remaining")
-            if remaining == "0" and reset_ts and reset_ts.isdigit():
-                wait_seconds = max(int(reset_ts) - int(time.time()) + 2, 1)
-                wait_seconds = min(wait_seconds, 120)
-            else:
-                wait_seconds = min(2 ** (attempt + 1), 60)
+            reset_known = False
+            wait_seconds = min(2 ** (attempt + 1), 60)
 
         print(f"  [github] Rate limited ({response.status_code}); waiting {wait_seconds}s before retry...")
         time.sleep(wait_seconds)
+        return reset_known
 
     def get(
         self,
@@ -98,7 +101,8 @@ class GitHubClient:
         req_headers = {"Accept": accept} if accept else None
 
         last_error: str | None = None
-        for attempt in range(config.GITHUB_MAX_RETRIES):
+        attempt = 0
+        while attempt < config.GITHUB_MAX_RETRIES:
             self._pace()
             try:
                 response = self.session.get(
@@ -113,6 +117,7 @@ class GitHubClient:
                 wait_seconds = min(2 ** (attempt + 1), 30)
                 print(f"  [github] Network error on {path}: {exc}. Retrying in {wait_seconds}s...")
                 time.sleep(wait_seconds)
+                attempt += 1
                 continue
 
             status = response.status_code
@@ -121,6 +126,7 @@ class GitHubClient:
                 wait_seconds = min(2 ** (attempt + 1), 20)
                 print(f"  [github] 202 Accepted (still computing) for {path}; retrying in {wait_seconds}s...")
                 time.sleep(wait_seconds)
+                attempt += 1
                 continue
 
             if status == 429 or (
@@ -130,17 +136,18 @@ class GitHubClient:
                     or "rate limit" in response.text.lower()
                 )
             ):
-                if attempt < config.GITHUB_MAX_RETRIES - 1:
-                    self._sleep_for_rate_limit(response, attempt)
-                    continue
                 last_error = f"HTTP {status}: rate limit persisted after retries"
-                break
+                # A wait with a known reset time does not use up a retry.
+                if not self._sleep_for_rate_limit(response, attempt):
+                    attempt += 1
+                continue
 
             if status >= 500:
                 last_error = f"HTTP {status}"
                 wait_seconds = min(2 ** (attempt + 1), 30)
                 print(f"  [github] Server error {status} on {path}; retrying in {wait_seconds}s...")
                 time.sleep(wait_seconds)
+                attempt += 1
                 continue
 
             if status == 200 or status in allow_statuses:
@@ -149,7 +156,7 @@ class GitHubClient:
                 )
                 payload = {
                     "status": status,
-                    "data": data,
+                    "data": sanitize(data),
                     "url": url,
                     "params": params or {},
                     "fetched_at": datetime.now(timezone.utc).isoformat(),

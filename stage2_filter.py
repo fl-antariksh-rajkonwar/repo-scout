@@ -11,10 +11,11 @@ from __future__ import annotations
 import json
 import re
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime
 from typing import Any
 
 import config
+from run_state import get_run_time
 
 NON_CODE_LANGUAGES = {
     None,
@@ -180,7 +181,7 @@ def run_stage2() -> dict[str, Any]:
 
     raw = json.loads(config.RAW_REPOS_PATH.read_text(encoding="utf-8"))
     repos: list[dict[str, Any]] = raw.get("repos") or []
-    now = datetime.now(timezone.utc)
+    now = get_run_time()
 
     passing: list[dict[str, Any]] = []
     dropped: list[dict[str, Any]] = []

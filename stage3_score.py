@@ -16,6 +16,7 @@ from typing import Any
 import config
 from github_client import GitHubClient, GitHubClientError
 from llm import LLMError, call_llm
+from run_state import get_run_time
 
 SCORING_SYSTEM_INSTRUCTION = (
     "You evaluate open-source software projects for AI agent tooling quality and "
@@ -396,7 +397,7 @@ def run_stage3() -> dict[str, Any]:
     filtered = json.loads(config.FILTERED_REPOS_PATH.read_text(encoding="utf-8"))
     repos: list[dict[str, Any]] = filtered.get("repos") or []
     client = GitHubClient()
-    now_utc = datetime.now(timezone.utc)
+    now_utc = get_run_time()
     since_iso = (now_utc - timedelta(days=config.SCORE_LOOKBACK_DAYS)).isoformat()
 
     print(f"Stage 3: Collecting metrics for {len(repos)} repos...")
