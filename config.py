@@ -13,6 +13,7 @@ CACHE_DIR = BASE_DIR / "cache"
 GITHUB_CACHE_DIR = CACHE_DIR / "github"
 LLM_CACHE_DIR = CACHE_DIR / "llm"
 TEARDOWNS_DIR = DATA_DIR / "teardowns"
+RESEARCH_STATE_DIR = CACHE_DIR / "research"
 
 RUN_DATE_PATH = DATA_DIR / "run_date.json"
 RAW_REPOS_PATH = DATA_DIR / "raw_repos.json"
@@ -34,6 +35,7 @@ GITHUB_MIN_DELAY_SECONDS = 0.25
 # Gemini model names (single place to swap models or providers)
 MODEL_SCORING = "gemini-3.5-flash-lite"
 MODEL_TEARDOWN = "gemini-3.8-flash"
+MODEL_RESEARCH = "gemini-3.8-flash"
 LLM_MAX_RETRIES = 4
 
 # Stage 1: Search
@@ -115,3 +117,14 @@ LLM_BATCH_DELAY_SECONDS = 1.5
 # Stage 4: Research
 TOP_N_RESEARCH = 5
 MAX_RESEARCH_LOOKUPS = 4
+RESEARCH_TEXT_MAX_CHARS = 8000
+RESEARCH_MAX_LINKS = 40
+RESEARCH_REQUIRED_QUESTIONS = {
+    "StaysUp/agentbus": (
+        "Is there a public reason for the jumps in GitHub stars on 3 December 2026 "
+        "(143 stars) and 16 December 2026 (486 stars)? Usual days are under 10."
+    ),
+}
+
+# Stage 5: Teardowns. 8 sections of this length keep a teardown under 400 words.
+TEARDOWN_SECTION_MAX_WORDS = 42

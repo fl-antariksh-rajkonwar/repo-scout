@@ -1,0 +1,147 @@
+{
+  "run_time": "2026-12-23T14:48:51.203925+00:00",
+  "model": "gemini-3.8-flash",
+  "repos": [
+    {
+      "full_name": "future-agi/future-agi",
+      "rank": 1,
+      "complete": true,
+      "lookups": [
+        {
+          "choice": "readme",
+          "argument": "",
+          "reason": "Examine the project README to check for mentions of cloud or enterprise pricing, alternatives, and production adoption.",
+          "for_required_question": false,
+          "source_url": "https://github.com/future-agi/future-agi#readme",
+          "found": "Future AGI is an open-source, self-hostable platform for evaluating, observing, and improving AI agent applications with tracing, evals, simulations, and gateway/guardrails. It offers a free cloud tier at app.futureagi.com alongside self-hosting via Docker.",
+          "fetched_at": "2026-12-23T21:15:45.273960+00:00"
+        },
+        {
+          "choice": "open_page",
+          "argument": "https://futureagi.com?utm_source=github&utm_medium=readme&utm_campaign=oss_repo&utm_content=logo",
+          "reason": "Check the homepage for details on paid plans, pricing tiers, customer adoption, and enterprise offerings.",
+          "for_required_question": false,
+          "source_url": "https://futureagi.com?utm_source=github&utm_medium=readme&utm_campaign=oss_repo&utm_content=logo",
+          "found": "The homepage only displayed the tagline 'Future AGI | Infrastructure to own your intelligence.' without further details.",
+          "fetched_at": "2026-12-23T21:15:58.739020+00:00"
+        },
+        {
+          "choice": "hn_search",
+          "argument": "futureagi",
+          "reason": "Search Hacker News for discussions about Future AGI to discover adoption, user sentiment, and competitor comparisons.",
+          "for_required_question": false,
+          "source_url": "https://hn.algolia.com/?type=story&q=futureagi",
+          "found": "not found",
+          "fetched_at": "2026-12-23T21:16:56.670667+00:00"
+        },
+        {
+          "choice": "repo_search",
+          "argument": "llm observability",
+          "reason": "Search GitHub repositories to identify competing open-source LLM observability and evaluation projects.",
+          "for_required_question": false,
+          "source_url": "https://github.com/search?type=repositories&q=llm+observability",
+          "found": "Search results show competing open-source LLM observability, evaluation, and engineering platforms, including Langfuse, MLflow, OpenObserve, RagaAI-Catalyst, Bisheng, and TensorZero.",
+          "fetched_at": "2026-12-23T21:17:12.877400+00:00"
+        }
+      ],
+      "required_question": null,
+      "summary": {
+        "paid_offering": "The project mentions a cloud version at app.futureagi.com alongside self-hosting, but paid pricing details were not found.",
+        "alternatives": "Langfuse, MLflow, OpenObserve, RagaAI-Catalyst, Bisheng, TensorZero",
+        "adoption_evidence": "The GitHub repository has 3,852 stars (1,568 in the past 30 days). Named customer case studies or production deployments were not found."
+      },
+      "finished_because": "lookup limit reached",
+      "correction": {
+        "adoption_evidence": "not found. GitHub stars are not adoption evidence."
+      }
+    },
+    {
+      "full_name": "StaysUp/agentbus",
+      "rank": 2,
+      "complete": true,
+      "lookups": [
+        {
+          "choice": "readme",
+          "argument": "",
+          "reason": "Examine the project README to identify paid offerings, competitors, adoption evidence, and gateway details.",
+          "for_required_question": false,
+          "source_url": "https://github.com/StaysUp/agentbus#readme",
+          "found": "The README describes AgentBus as cross-vendor middleware and a cockpit for managing coding agents (like Claude Code and Codex) with sandboxing and cost tracking. It references a hosted team offering with early access signup at staysup.io/teams. No specific pricing or competitor comparisons are provided in the README.",
+          "fetched_at": "2026-12-23T21:18:44.547780+00:00"
+        },
+        {
+          "choice": "hn_search",
+          "argument": "agentbus",
+          "reason": "Search Hacker News to see if front-page posts or launches explain the star jumps on 3 and 16 December.",
+          "for_required_question": true,
+          "source_url": "https://hn.algolia.com/?type=story&q=agentbus",
+          "found": "The Hacker News search results do not reference StaysUp/agentbus or provide any explanation for star jumps on 3 December 2026 or 16 December 2026.",
+          "fetched_at": "2026-12-23T21:18:51.348492+00:00"
+        },
+        {
+          "choice": "open_page",
+          "argument": "https://agentbus.art",
+          "reason": "Check the project homepage to find details on paid offerings, pricing, competitors, and adoption evidence.",
+          "for_required_question": false,
+          "source_url": "https://agentbus.art",
+          "found": "The agentbus.art landing page presents AgentBus as a cross-vendor middleware and cockpit to run multiple coding agents (Claude Code, Codex, Antigravity, OpenCode, OpenRouter models). It mentions a planned 1.0 milestone for hosted and teams capabilities, but no pricing details.",
+          "fetched_at": "2026-12-23T21:18:55.453471+00:00"
+        },
+        {
+          "choice": "open_page",
+          "argument": "https://staysup.io",
+          "reason": "Check the main company website staysup.io to see if there is any information on the hosted team offering or pricing.",
+          "for_required_question": false,
+          "source_url": "https://staysup.io",
+          "found": "The StaysUp homepage lists AgentBus along with Lore Bug, described as the hosted AgentBus service for agents across machines with shared records and rules. It features research articles and internal usage metrics, but does not provide pricing details.",
+          "fetched_at": "2026-12-23T21:18:59.524431+00:00"
+        }
+      ],
+      "required_question": "Is there a public reason for the jumps in GitHub stars on 3 December 2026 (143 stars) and 16 December 2026 (486 stars)? Usual days are under 10.",
+      "summary": {
+        "paid_offering": "A hosted AgentBus service (Lore Bug / hosted teams offering) is mentioned, but specific pricing is not found.",
+        "alternatives": "not found",
+        "adoption_evidence": "794 GitHub stars; internal production adoption by StaysUp running 751 agent sessions against shared memory and tracking multi-vendor checks on code changes.",
+        "answer_to_required_question": "not found"
+      },
+      "finished_because": "lookup limit reached",
+      "correction": {
+        "adoption_evidence": "not found (independent). GitHub stars are not adoption evidence. Self-reported: an article listed on staysup.io says the company ran 751 agent sessions against one shared memory; this is a measurement write-up, not production adoption."
+      }
+    },
+    {
+      "full_name": "0sec-labs/0security",
+      "rank": 3,
+      "complete": false,
+      "lookups": [
+        {
+          "choice": "readme",
+          "argument": "",
+          "reason": "Examine the project README to learn about features, commercial offerings, and potential competitors or integrations.",
+          "for_required_question": false,
+          "source_url": "https://github.com/0sec-labs/0security#readme",
+          "found": "",
+          "fetched_at": "2026-12-23T21:20:04.017744+00:00"
+        }
+      ],
+      "required_question": null,
+      "error": "LLM call failed for model gemini-3.8-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    },
+    {
+      "full_name": "davidondrej/cloudroom",
+      "rank": 4,
+      "complete": false,
+      "lookups": [],
+      "required_question": null,
+      "error": "LLM call failed for model gemini-3.8-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, descriptio"
+    },
+    {
+      "full_name": "Gentleman-Programming/gentle-shell",
+      "rank": 5,
+      "complete": false,
+      "lookups": [],
+      "required_question": null,
+      "error": "LLM call failed for model gemini-3.8-flash: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.8-flash, descriptio"
+    }
+  ]
+}
