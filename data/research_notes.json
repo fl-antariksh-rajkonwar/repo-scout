@@ -107,6 +107,13 @@
       "finished_because": "lookup limit reached",
       "correction": {
         "adoption_evidence": "not found (independent). GitHub stars are not adoption evidence. Self-reported: an article listed on staysup.io says the company ran 751 agent sessions against one shared memory; this is a measurement write-up, not production adoption."
+      },
+      "manual_check": {
+        "note": "Checked 24 Dec 2026: lorebug.art is marked under construction, with early access for teams. No price, login, launch date or named customers on lorebug.art or staysup.io/teams.",
+        "links": [
+          "https://lorebug.art",
+          "https://staysup.io/teams"
+        ]
       }
     },
     {

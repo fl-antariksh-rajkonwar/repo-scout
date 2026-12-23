@@ -126,5 +126,7 @@ RESEARCH_REQUIRED_QUESTIONS = {
     ),
 }
 
-# Stage 5: Teardowns. 8 sections of this length keep a teardown under 400 words.
+# Stage 5: Teardowns. Words per section; a first sentence longer than this is kept
+# whole, so a teardown can go slightly over 400 words.
 TEARDOWN_SECTION_MAX_WORDS = 42
+TEARDOWN_CASE_MAX_WORDS = 70  # "Case for" and "Case against"

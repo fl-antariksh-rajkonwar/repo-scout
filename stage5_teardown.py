@@ -1,7 +1,7 @@
 """Stage 5: Write a short teardown of each researched repository.
 
 One model call per repository, using the saved Stage 3 metrics, the Stage 4
-research notes and the cached README. Writes data/teardowns/<owner>__<repo>.md
+research notes (including any manual_check) and the cached README. Writes data/teardowns/<owner>__<repo>.md
 and data/teardowns_meta.json. Repositories without completed research are
 skipped. Teardowns give the case for and against, not a verdict.
 """
@@ -28,6 +28,11 @@ SECTIONS = {
     "case_for": "Case for",
     "case_against": "Case against",
 }
+
+# A sentence end, with any citations after it. Not after "e.g.", "i.e." or "vs.".
+SENTENCE_END_RE = re.compile(
+    r"(?<!e\.g)(?<!i\.e)(?<!\bvs)[.!?](?:\s*\[[\d,\s]+\])*(?=\s|$)"
+)
 
 RESPONSE_SCHEMA: dict[str, Any] = {
     "type": "object",
@@ -75,11 +80,21 @@ def _build_prompt(
         ],
     }
     readme_source = number.get(f"{repo['html_url']}#readme", "none")
+    manual = research.get("manual_check")
+    manual_block = ""
+    if manual:
+        cited = "".join(f"[{number[url]}]" for url in manual["links"])
+        manual_block = (
+            "A person checked this by hand. Use it, and where it differs from the research "
+            f"data or README, follow it. Cite it as {cited}:\n{manual['note']}\n\n"
+        )
     return (
         f"Write a teardown with these fields: {', '.join(SECTIONS)}. Use at most "
-        f"{config.TEARDOWN_SECTION_MAX_WORDS - 7} words in each, in complete sentences. "
+        f"{config.TEARDOWN_SECTION_MAX_WORDS - 7} words in each, except case_for and "
+        f"case_against with at most {config.TEARDOWN_CASE_MAX_WORDS - 7}, in complete sentences. "
         "After each factual statement cite its source number in square brackets, like [2].\n\n"
-        "Research data:\n"
+        + manual_block
+        + "Research data:\n"
         + _data_block(json.dumps(data, ensure_ascii=False, indent=2))
         + f"\n\nREADME (source {readme_source}):\n"
         + _data_block(readme_text or "not found")
@@ -87,15 +102,14 @@ def _build_prompt(
 
 
 def _limit_words(text: str, limit: int) -> str:
-    """Drop whole sentences past the limit, so no claim or label is cut in half."""
+    """Drop whole sentences past the limit. The first sentence is always kept whole."""
     if len(text.split()) <= limit:
         return text
-    kept = ""
-    for match in re.finditer(r"[.!?](?:\s*\[\d+\])*(?=\s|$)", text):
-        if len(text[: match.end()].split()) > limit:
-            break
-        kept = text[: match.end()]
-    return kept or "Omitted: over the length limit."
+    ends = [match.end() for match in SENTENCE_END_RE.finditer(text)]
+    if not ends:
+        return text
+    fitting = [end for end in ends if len(text[:end].split()) <= limit]
+    return text[: fitting[-1] if fitting else ends[0]]
 
 
 def _link_citations(text: str, sources: list[str]) -> str:
@@ -116,7 +130,12 @@ def _render(name: str, sections: dict[str, Any], sources: list[str]) -> str:
     parts = [f"# {name}"]
     for key, title in SECTIONS.items():
         body = clean_text(str(sections.get(key) or "")).strip() or "not found"
-        body = _limit_words(body, config.TEARDOWN_SECTION_MAX_WORDS)
+        limit = (
+            config.TEARDOWN_CASE_MAX_WORDS
+            if key in ("case_for", "case_against")
+            else config.TEARDOWN_SECTION_MAX_WORDS
+        )
+        body = _limit_words(body, limit)
         parts.append(f"## {title}\n{_link_citations(body, sources)}")
     listed = "\n".join(f"{n}. <{url}>" for n, url in enumerate(sources, start=1))
     parts.append(f"## Sources\n{listed}")
@@ -148,7 +167,9 @@ def run_stage5() -> dict[str, Any]:
         except GitHubClientError:
             readme_text, readme_url = "", ""
         lookup_urls = [item["source_url"] for item in research[name]["lookups"]]
-        sources = [u for u in dict.fromkeys([repo["html_url"], readme_url, *lookup_urls]) if u]
+        manual_urls = research[name].get("manual_check", {}).get("links", [])
+        urls = [repo["html_url"], readme_url, *lookup_urls, *manual_urls]
+        sources = [u for u in dict.fromkeys(urls) if u]
         try:
             sections = json.loads(
                 call_llm(
