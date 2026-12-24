@@ -39,6 +39,9 @@ def can_open(url: str) -> bool:
         return False
     if any(host == blocked or host.endswith("." + blocked) for blocked in BLOCKED_HOSTS):
         return False
+    # Y Combinator company pages are mostly founder profiles.
+    if host.endswith("ycombinator.com") and parts.path.startswith("/companies"):
+        return False
     if re.search(r"\.(png|jpe?g|gif|svg|webp|zip|gz|pdf|mp4)$", parts.path, re.IGNORECASE):
         return False
     return not any(blocked in parts.path.lower() for blocked in BLOCKED_PATHS)

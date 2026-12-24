@@ -65,7 +65,10 @@ def call_llm(
     if not api_key:
         raise LLMError("GEMINI_API_KEY is not set in .env or environment.")
 
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(
+        api_key=api_key,
+        http_options=types.HttpOptions(timeout=config.LLM_TIMEOUT_SECONDS * 1000),
+    )
 
     gen_config_kwargs: dict[str, Any] = {}
     if system_instruction:

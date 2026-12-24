@@ -122,7 +122,6 @@ def _state_path(full_name: str) -> Path:
 def _save_notes(entries: dict[str, dict[str, Any]]) -> dict[str, Any]:
     notes = {
         "run_time": get_run_time().isoformat(),
-        "model": config.MODEL_RESEARCH,
         "repos": sorted(entries.values(), key=lambda item: item["rank"]),
     }
     config.RESEARCH_NOTES_PATH.write_text(
@@ -165,6 +164,9 @@ def _research_repo(
                 response_schema=STEP_SCHEMA,
             )
         )
+        models = entry.setdefault("models", [])
+        if config.MODEL_RESEARCH not in models:
+            models.append(config.MODEL_RESEARCH)
         if lookups:
             lookups[-1]["found"] = research_tools.clean_text(step["found"]).strip() or "not found"
 
@@ -189,6 +191,7 @@ def _research_repo(
         lookups.append(
             {
                 "choice": action,
+                "chosen_by": config.MODEL_RESEARCH,
                 "argument": argument if action in ("open_page", "hn_search", "repo_search") else "",
                 "reason": step["reason"],
                 "for_required_question": bool(question and step["for_required_question"]),

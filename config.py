@@ -37,6 +37,7 @@ MODEL_SCORING = "gemini-3.5-flash-lite"
 MODEL_TEARDOWN = "gemini-3.8-flash"
 MODEL_RESEARCH = "gemini-3.8-flash"
 LLM_MAX_RETRIES = 4
+LLM_TIMEOUT_SECONDS = 120
 
 # Stage 1: Search
 CREATED_WITHIN_DAYS = 365
