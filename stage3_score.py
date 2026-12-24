@@ -284,6 +284,18 @@ def _fetch_readme(client: GitHubClient, full_name: str) -> str:
     return resp["data"][: config.README_MAX_CHARS]
 
 
+def _fetch_license(client: GitHubClient, full_name: str) -> tuple[str, str | None]:
+    """Name a licence GitHub could not classify, from the title of its licence file."""
+    unread = "licence file not recognized by GitHub (not read)"
+    try:
+        resp = client.get(f"/repos/{full_name}/license", allow_statuses=(403, 404))
+    except GitHubClientError:
+        return unread, None
+    if resp.get("status") != 200 or not resp["data"].get("title"):
+        return unread, None
+    return resp["data"]["title"], resp["data"].get("html_url")
+
+
 def _compute_star_flags(repo: dict[str, Any], star_metrics: dict[str, Any]) -> list[str]:
     """Compute 'check the stars' flags (informational only, never deducted from score)."""
     flags: list[str] = []
@@ -454,6 +466,8 @@ def run_stage3() -> dict[str, Any]:
             "readme_available": bool(readme),
             "_readme": readme,
         }
+        if entry["license"] == "NOASSERTION":
+            entry["license"], entry["license_url"] = _fetch_license(client, full_name)
         collected.append(entry)
 
         if star_metrics.get("raw_star_buckets") is not None:

@@ -6,6 +6,7 @@ are not opened, and no GitHub token is sent to outside sites.
 
 from __future__ import annotations
 
+import html
 import ipaddress
 import re
 import socket
@@ -22,14 +23,30 @@ from sanitize import sanitize
 
 HANDLE_RE = re.compile(r"(?<![\w/`.])@[A-Za-z0-9][A-Za-z0-9-]*(?![\w/.-])")
 URL_RE = re.compile(r"https?://[^\s\"'<>()\[\]`]+")
+HTML_TAG_RE = re.compile(
+    r"</?(?:a|b|br|center|code|details|div|em|h[1-6]|hr|i|img|kbd|li|ol|p|picture|pre|source|"
+    r"span|strong|sub|summary|sup|table|tbody|td|th|thead|tr|ul|video)\b[^>]*>",
+    re.IGNORECASE,
+)
 # Profile and people pages, and GitHub (reached through the API lookups instead).
 BLOCKED_HOSTS = ("github.com", "linkedin.com", "twitter.com", "x.com", "facebook.com", "instagram.com")
-BLOCKED_PATHS = ("/team", "/people", "/contributors", "/author")
+BLOCKED_SEGMENTS = {"team", "people", "contributors", "author", "authors"}
 PRICING_RE = re.compile(r"pric|/plans|billing", re.IGNORECASE)
 
 
 def clean_text(text: str) -> str:
     return HANDLE_RE.sub("[handle removed]", sanitize(text or ""))
+
+
+def strip_markup(text: str) -> str:
+    """Drop badges, images, HTML tags and link targets so the text limit holds prose."""
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL)
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
+    text = re.sub(r"\[([^\[\]]*)\]\([^)]*\)", r"\1", text)
+    text = re.sub(r"^\s*\[[^\]]+\]:\s*\S+.*$", "", text, flags=re.MULTILINE)
+    text = HTML_TAG_RE.sub("", text)
+    text = html.unescape(text).replace("\xa0", " ")
+    return re.sub(r"\n\s*\n+", "\n\n", re.sub(r"[ \t]{2,}", " ", text)).strip()
 
 
 def can_open(url: str) -> bool:
@@ -44,7 +61,7 @@ def can_open(url: str) -> bool:
         return False
     if re.search(r"\.(png|jpe?g|gif|svg|webp|zip|gz|pdf|mp4)$", parts.path, re.IGNORECASE):
         return False
-    return not any(blocked in parts.path.lower() for blocked in BLOCKED_PATHS)
+    return not BLOCKED_SEGMENTS.intersection(parts.path.lower().split("/"))
 
 
 def _is_public_host(host: str) -> bool:
@@ -133,7 +150,8 @@ def readme(client: GitHubClient, full_name: str) -> dict[str, Any]:
     )
     if response["status"] != 200:
         return _result(source, "No README found.")
-    return _result(source, response["data"], URL_RE.findall(response["data"]))
+    text = response["data"]
+    return _result(source, strip_markup(text), URL_RE.findall(text))
 
 
 def releases(client: GitHubClient, full_name: str) -> dict[str, Any]:

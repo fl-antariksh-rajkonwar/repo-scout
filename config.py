@@ -23,7 +23,7 @@ DROPPED_LOG_PATH = DATA_DIR / "dropped_log.json"
 SCORED_REPOS_PATH = DATA_DIR / "scored_repos.json"
 RESEARCH_NOTES_PATH = DATA_DIR / "research_notes.json"
 TEARDOWNS_META_PATH = DATA_DIR / "teardowns_meta.json"
-REVIEWS_PATH = BASE_DIR / "reviews.json"
+REVIEWS_PATH = DATA_DIR / "reviews.json"
 
 # GitHub REST API settings
 GITHUB_API_BASE = "https://api.github.com"
@@ -34,7 +34,7 @@ GITHUB_MIN_DELAY_SECONDS = 0.25
 
 # Gemini model names (single place to swap models or providers)
 MODEL_SCORING = "gemini-3.5-flash-lite"
-MODEL_TEARDOWN = "gemini-3.8-flash"
+MODEL_TEARDOWN = "gemini-3.6-flash"
 MODEL_RESEARCH = "gemini-3.8-flash"
 LLM_MAX_RETRIES = 4
 LLM_TIMEOUT_SECONDS = 120

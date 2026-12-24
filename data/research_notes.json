@@ -132,7 +132,7 @@
     {
       "full_name": "0sec-labs/0security",
       "rank": 3,
-      "complete": false,
+      "complete": true,
       "lookups": [
         {
           "choice": "readme",
@@ -171,7 +171,7 @@
           "reason": "Checking the Y Combinator profile for 0security to gather potential details on adoption or enterprise offerings.",
           "for_required_question": false,
           "source_url": "https://www.ycombinator.com/companies/0security",
-          "found": "",
+          "found": "The Y Combinator company page shows 0security offers cloud and enterprise deployments, including cloud.0.security with a $100 credit (50 PRs free). It self-reports partnerships with EY and defense organizations, and claims to have fixed 30+ Linux kernel zero-day vulnerabilities and 500+ CVEs. Specific paid pricing tiers beyond the free credit were not found.",
           "fetched_at": "2026-12-24T09:37:57.028827+00:00"
         }
       ],
@@ -180,7 +180,12 @@
         "gemini-3.8-flash",
         "gemini-3.6-flash"
       ],
-      "error": "LLM call failed for model gemini-3.6-flash: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+      "summary": {
+        "paid_offering": "0security offers a paid Cloud service (cloud.0.security) with a trial offering of $100 on us (50 PRs free) and an Enterprise offering for custom deployment and management. Specific pricing tiers beyond the $100 credit were not found.",
+        "alternatives": "not found",
+        "adoption_evidence": "The project self-reports partnerships with EY and defense organizations, as well as finding and fixing 30+ Linux kernel zero-day vulnerabilities and 500+ CVEs. Independent non-self-reported evidence of adoption was not found."
+      },
+      "finished_because": "lookup limit reached"
     },
     {
       "full_name": "davidondrej/cloudroom",

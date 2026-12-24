@@ -1,0 +1,32 @@
+{
+  "run_time": "2026-12-23T14:48:51.203925+00:00",
+  "model": "gemini-3.6-flash",
+  "written": [
+    {
+      "full_name": "future-agi/future-agi",
+      "rank": 1,
+      "file": "future-agi__future-agi.md"
+    },
+    {
+      "full_name": "StaysUp/agentbus",
+      "rank": 2,
+      "file": "StaysUp__agentbus.md"
+    },
+    {
+      "full_name": "0sec-labs/0security",
+      "rank": 3,
+      "file": "0sec-labs__0security.md"
+    },
+    {
+      "full_name": "davidondrej/cloudroom",
+      "rank": 4,
+      "file": "davidondrej__cloudroom.md"
+    },
+    {
+      "full_name": "Gentleman-Programming/gentle-shell",
+      "rank": 5,
+      "file": "Gentleman-Programming__gentle-shell.md"
+    }
+  ],
+  "skipped": []
+}

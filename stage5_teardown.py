@@ -34,6 +34,9 @@ SENTENCE_END_RE = re.compile(
     r"(?<!e\.g)(?<!i\.e)(?<!\bvs)[.!?](?:\s*\[[\d,\s]+\])*(?=\s|$)"
 )
 
+# A teardown with this heading was edited by a person and is not overwritten.
+CORRECTED_HEADING = "## Corrected after review"
+
 RESPONSE_SCHEMA: dict[str, Any] = {
     "type": "object",
     "properties": {key: {"type": "string"} for key in SECTIONS},
@@ -61,15 +64,20 @@ def _build_prompt(
     repo: dict[str, Any], research: dict[str, Any], readme_text: str, sources: list[str]
 ) -> str:
     number = {url: n for n, url in enumerate(sources, start=1)}
+    metrics = {
+        key: repo.get(key)
+        for key in ("total_stars", "stars_30d", "forks_count", "commits_30d", "contributors")
+    }
+    for key in ("commits_30d", "contributors"):
+        if repo.get(f"{key}_capped"):
+            metrics[key] = f"{metrics[key]}+ (counting stopped here; the real number may be higher)"
     data = {
         "project": {
             key: repo.get(key)
             for key in ("full_name", "description", "homepage", "license", "language", "age_days")
         },
-        "interest_metrics_not_adoption": {
-            key: repo.get(key)
-            for key in ("total_stars", "stars_30d", "forks_count", "commits_30d", "contributors")
-        },
+        "interest_metrics_not_adoption": metrics,
+        "license_source": number.get(repo.get("license_url")),
         "star_flags": repo.get("star_flags") or [],
         "metrics_source": number[repo["html_url"]],
         # A correction replaces the summary line it corrects.
@@ -79,6 +87,8 @@ def _build_prompt(
             for item in research["lookups"]
         ],
     }
+    if data["project"]["license"] == "NOASSERTION":
+        data["project"]["license"] = "has a licence file that GitHub could not classify"
     readme_source = number.get(f"{repo['html_url']}#readme", "none")
     manual = research.get("manual_check")
     manual_block = ""
@@ -160,6 +170,11 @@ def run_stage5() -> dict[str, Any]:
         if name not in research:
             skipped.append({"full_name": name, "reason": "research not complete"})
             continue
+        path = config.TEARDOWNS_DIR / f"{name.replace('/', '__')}.md"
+        if path.exists() and CORRECTED_HEADING in path.read_text(encoding="utf-8"):
+            print(f"  [{repo['rank']}] {name}: corrected by hand, kept")
+            written.append({"full_name": name, "rank": repo["rank"], "file": path.name})
+            continue
         print(f"  [{repo['rank']}] {name}")
         try:
             document = readme(client, name)
@@ -168,7 +183,7 @@ def run_stage5() -> dict[str, Any]:
             readme_text, readme_url = "", ""
         lookup_urls = [item["source_url"] for item in research[name]["lookups"]]
         manual_urls = research[name].get("manual_check", {}).get("links", [])
-        urls = [repo["html_url"], readme_url, *lookup_urls, *manual_urls]
+        urls = [repo["html_url"], readme_url, *lookup_urls, *manual_urls, repo.get("license_url")]
         sources = [u for u in dict.fromkeys(urls) if u]
         try:
             sections = json.loads(
@@ -186,7 +201,6 @@ def run_stage5() -> dict[str, Any]:
                 break
             continue
 
-        path = config.TEARDOWNS_DIR / f"{name.replace('/', '__')}.md"
         path.write_text(_render(name, sections, sources), encoding="utf-8")
         written.append({"full_name": name, "rank": repo["rank"], "file": path.name})
 

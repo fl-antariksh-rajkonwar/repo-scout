@@ -1,0 +1,44 @@
+{
+  "verdict_options": [
+    "try",
+    "watch",
+    "skip"
+  ],
+  "reviews": [
+    {
+      "full_name": "future-agi/future-agi",
+      "rank": 1,
+      "verdict": "",
+      "reason": "",
+      "what_would_change_my_mind": ""
+    },
+    {
+      "full_name": "StaysUp/agentbus",
+      "rank": 2,
+      "verdict": "",
+      "reason": "",
+      "what_would_change_my_mind": ""
+    },
+    {
+      "full_name": "0sec-labs/0security",
+      "rank": 3,
+      "verdict": "",
+      "reason": "",
+      "what_would_change_my_mind": ""
+    },
+    {
+      "full_name": "davidondrej/cloudroom",
+      "rank": 4,
+      "verdict": "",
+      "reason": "",
+      "what_would_change_my_mind": ""
+    },
+    {
+      "full_name": "Gentleman-Programming/gentle-shell",
+      "rank": 5,
+      "verdict": "",
+      "reason": "",
+      "what_would_change_my_mind": ""
+    }
+  ]
+}

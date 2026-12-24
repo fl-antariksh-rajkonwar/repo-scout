@@ -40,9 +40,26 @@ after the reset; Stage 4 continues from the saved results.
 - Each repository in `data/research_notes.json` lists its `models`, and each
   lookup has `chosen_by`. Differences between repositories may partly come from
   the model.
-- The configured model is unchanged.
+- Stage 4 is still configured for 3.8. Stage 5 is configured for 3.6.
 
 ## Some pages could not be read
 
 Pages are fetched without running JavaScript. Pages that need it often returned
 only a title, so "not found" can mean "couldn't read the page".
+
+## A wrong licence claim, caught in review
+
+The `StaysUp/agentbus` teardown first said the project had no open-source licence.
+GitHub reports `NOASSERTION` when it cannot classify a licence file, and that value
+was passed to the model as if it named the licence. The claim-by-claim check of the
+teardowns caught it: reading the repository's licence file through the GitHub API
+showed the Functional Source License, Version 1.1, ALv2 Future License.
+
+Stage 3 now records the licence file's title and link in this case. Saved Stage 3
+data from the 2026-12-23 run still says `NOASSERTION`.
+
+## Teardowns are checked by hand
+
+Claims are compared with their sources after Stage 5. A corrected teardown has a
+"Corrected after review" note, the model's text is kept in `data/teardowns/original/`,
+and Stage 5 does not overwrite it.
