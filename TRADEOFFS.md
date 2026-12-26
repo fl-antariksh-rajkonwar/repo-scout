@@ -47,6 +47,15 @@ after the reset; Stage 4 continues from the saved results.
 Pages are fetched without running JavaScript. Pages that need it often returned
 only a title, so "not found" can mean "couldn't read the page".
 
+## No country filter
+
+Repositories are not filtered or ranked by country.
+
+## Only public code
+
+The search covers public GitHub repositories, so it misses companies that sell closed
+products.
+
 ## A wrong licence claim, caught in review
 
 The `StaysUp/agentbus` teardown first said the project had no open-source licence.
@@ -56,10 +65,11 @@ teardowns caught it: reading the repository's licence file through the GitHub AP
 showed the Functional Source License, Version 1.1, ALv2 Future License.
 
 Stage 3 now records the licence file's title and link in this case. Saved Stage 3
-data from the 2026-12-23 run still says `NOASSERTION`.
+data from the 2026-12-23 run was updated to match; raw GitHub data still says `NOASSERTION`.
 
-## Teardowns are checked by hand
+## Teardowns are checked after writing
 
-Claims are compared with their sources after Stage 5. A corrected teardown has a
+Claims are compared with their sources after Stage 5. For the 2026-12-23 run an AI coding
+assistant did this check and the corrections. A corrected teardown has a
 "Corrected after review" note, the model's text is kept in `data/teardowns/original/`,
 and Stage 5 does not overwrite it.

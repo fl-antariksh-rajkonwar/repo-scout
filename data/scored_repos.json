@@ -111,7 +111,7 @@
         "middleware",
         "observability"
       ],
-      "license": "NOASSERTION",
+      "license": "Functional Source License, Version 1.1, ALv2 Future License",
       "created_at": "2026-11-06T20:23:23Z",
       "pushed_at": "2026-12-23T19:47:43Z",
       "default_branch": "main",
@@ -155,7 +155,8 @@
         "commercial_potential": 0.8889
       },
       "score": 0.8561,
-      "rank": 2
+      "rank": 2,
+      "license_url": "https://github.com/StaysUp/agentbus/blob/main/LICENSE"
     },
     {
       "full_name": "0sec-labs/0security",
@@ -610,7 +611,7 @@
         "opencode",
         "repo-map"
       ],
-      "license": "NOASSERTION",
+      "license": "Functional Source License, Version 1.1, MIT Future License",
       "created_at": "2026-08-08T11:33:08Z",
       "pushed_at": "2026-12-23T04:34:14Z",
       "default_branch": "main",
@@ -652,7 +653,8 @@
         "commercial_potential": 0.7778
       },
       "score": 0.8316,
-      "rank": 9
+      "rank": 9,
+      "license_url": "https://github.com/aoci-spec/aoci-code/blob/main/LICENSE"
     },
     {
       "full_name": "future-agi/omega",

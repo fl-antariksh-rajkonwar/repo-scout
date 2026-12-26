@@ -1,3 +1,5 @@
+> **Uncorrected model output.** Kept for comparison and may contain errors. The corrected version is [StaysUp__agentbus.md](../StaysUp__agentbus.md).
+
 # StaysUp/agentbus
 
 ## What it does

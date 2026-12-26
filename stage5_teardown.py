@@ -34,7 +34,7 @@ SENTENCE_END_RE = re.compile(
     r"(?<!e\.g)(?<!i\.e)(?<!\bvs)[.!?](?:\s*\[[\d,\s]+\])*(?=\s|$)"
 )
 
-# A teardown with this heading was edited by a person and is not overwritten.
+# A teardown with this heading was edited after writing and is not overwritten.
 CORRECTED_HEADING = "## Corrected after review"
 
 RESPONSE_SCHEMA: dict[str, Any] = {
@@ -172,7 +172,7 @@ def run_stage5() -> dict[str, Any]:
             continue
         path = config.TEARDOWNS_DIR / f"{name.replace('/', '__')}.md"
         if path.exists() and CORRECTED_HEADING in path.read_text(encoding="utf-8"):
-            print(f"  [{repo['rank']}] {name}: corrected by hand, kept")
+            print(f"  [{repo['rank']}] {name}: already corrected, kept")
             written.append({"full_name": name, "rank": repo["rank"], "file": path.name})
             continue
         print(f"  [{repo['rank']}] {name}")

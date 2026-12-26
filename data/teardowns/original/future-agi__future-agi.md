@@ -1,3 +1,5 @@
+> **Uncorrected model output.** Kept for comparison and may contain errors. The corrected version is [future-agi__future-agi.md](../future-agi__future-agi.md).
+
 # future-agi/future-agi
 
 ## What it does

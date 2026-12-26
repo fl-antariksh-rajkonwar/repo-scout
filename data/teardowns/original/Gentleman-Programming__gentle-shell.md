@@ -1,3 +1,5 @@
+> **Uncorrected model output.** Kept for comparison and may contain errors. The corrected version is [Gentleman-Programming__gentle-shell.md](../Gentleman-Programming__gentle-shell.md).
+
 # Gentleman-Programming/gentle-shell
 
 ## What it does

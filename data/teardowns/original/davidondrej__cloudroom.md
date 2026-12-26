@@ -1,3 +1,5 @@
+> **Uncorrected model output.** Kept for comparison and may contain errors. The corrected version is [davidondrej__cloudroom.md](../davidondrej__cloudroom.md).
+
 # davidondrej/cloudroom
 
 ## What it does

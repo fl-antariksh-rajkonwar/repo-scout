@@ -8,37 +8,37 @@
     {
       "full_name": "future-agi/future-agi",
       "rank": 1,
-      "verdict": "",
-      "reason": "",
-      "what_would_change_my_mind": ""
+      "verdict": "watch",
+      "reason": "Broad product and an early team, but strong rivals. Its website also went down when the domain expired on 25 December 2026, and was back the next day.",
+      "what_would_change_my_mind": "A named customer explaining why they chose it over Langfuse."
     },
     {
       "full_name": "StaysUp/agentbus",
       "rank": 2,
-      "verdict": "",
-      "reason": "",
-      "what_would_change_my_mind": ""
+      "verdict": "skip",
+      "reason": "Most of its recent stars came on one unexplained day, and the paid version isn't live.",
+      "what_would_change_my_mind": "Real teams using it, and a working paid product."
     },
     {
       "full_name": "0sec-labs/0security",
       "rank": 3,
-      "verdict": "",
-      "reason": "",
-      "what_would_change_my_mind": ""
+      "verdict": "watch",
+      "reason": "A real problem, but its biggest claims are self-reported.",
+      "what_would_change_my_mind": "Independent proof from a customer."
     },
     {
       "full_name": "davidondrej/cloudroom",
       "rank": 4,
-      "verdict": "",
-      "reason": "",
-      "what_would_change_my_mind": ""
+      "verdict": "try",
+      "reason": "My coding agents stop when my laptop sleeps, so this solves a problem I have. I'd use it before talking to the team. I'd want my company to pay, not me.",
+      "what_would_change_my_mind": "If I couldn't trust how each user's work is kept separate."
     },
     {
       "full_name": "Gentleman-Programming/gentle-shell",
       "rank": 5,
-      "verdict": "",
-      "reason": "",
-      "what_would_change_my_mind": ""
+      "verdict": "skip",
+      "reason": "A useful free tool, but it has no paid plan.",
+      "what_would_change_my_mind": "A clear way to make money."
     }
   ]
 }

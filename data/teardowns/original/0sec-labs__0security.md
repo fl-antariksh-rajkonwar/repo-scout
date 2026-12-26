@@ -1,3 +1,5 @@
+> **Uncorrected model output.** Kept for comparison and may contain errors. The corrected version is [0sec-labs__0security.md](../0sec-labs__0security.md).
+
 # 0sec-labs/0security
 
 ## What it does
