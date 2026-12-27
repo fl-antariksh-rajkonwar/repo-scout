@@ -27,6 +27,26 @@ WEIGHT_LABELS = {
     "total_stars": "Total stars",
 }
 NOT_REVIEWED = "not reviewed"
+NAV_LINKS = (
+    "[Top 5 and verdicts](#top-5) [Ranking](#ranking) [Limits](#limits) [Back to top](#top)"
+)
+# Keeps the link row under Streamlit's 3.75rem top bar while scrolling, and stops
+# jumped-to headings from landing behind the two.
+NAV_STYLE = """
+<style>
+[data-testid="stHeader"] { background: #FFFFFF; }
+[data-testid="stLayoutWrapper"]:has(> .st-key-nav) {
+  position: sticky; top: 3.75rem; z-index: 99; background: #FFFFFF;
+  border-bottom: 1px solid #E6E6E9;
+}
+.st-key-nav [data-testid="stMarkdownContainer"] { margin-bottom: 0; }
+.st-key-nav p { display: flex; flex-wrap: wrap; column-gap: 0.25rem; margin: 0; }
+.st-key-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.25rem; }
+h1[id="top"] { scroll-margin-top: 8rem; }
+h2[id] { scroll-margin-top: 7rem; }
+@media (max-width: 640px) { h2[id] { scroll-margin-top: 10rem; } }
+</style>
+"""
 FIRST_LOOK = "First look, based on public information. Not tested hands-on."
 VERDICT_LABELS = {"try": "worth using myself first"}
 ROWS_SHOWN = 10
@@ -65,7 +85,10 @@ def licence(repo: dict[str, Any]) -> str:
 
 def show_header(raw: dict, filtered: dict, scored: dict, research: dict) -> None:
     run_time = datetime.fromisoformat(load(config.RUN_DATE_PATH)["run_time"])
-    st.title("repo-scout")
+    st.title("repo-scout", anchor="top")
+    st.html(NAV_STYLE)
+    with st.container(key="nav"):
+        st.markdown(NAV_LINKS)
     st.write("Finds recent AI agent tooling on GitHub, ranks it and researches the top five.")
     st.caption(f"Run date: {run_time:%d %B %Y}. Saved results only; nothing on this page is live.")
     researched = sum(1 for item in research["repos"] if item.get("complete"))
@@ -82,7 +105,7 @@ def show_header(raw: dict, filtered: dict, scored: dict, research: dict) -> None
 
 
 def show_ranking(repos: list[dict], verdicts: dict[str, str]) -> None:
-    st.header("Ranking")
+    st.header("Ranking", anchor="ranking")
     with st.expander("Score weights"):
         st.caption("Weights are divided by their total. Changing them re-ranks every repository.")
         weights = {}
@@ -168,7 +191,7 @@ def show_teardown(full_name: str) -> None:
 
 
 def show_top(repos: list[dict], reviews: dict[str, dict], research: dict) -> None:
-    st.header("Top 5")
+    st.header("Top 5", anchor="top-5")
     st.caption("The five researched repositories, in default-weight order.")
     entries = {item["full_name"]: item for item in research["repos"]}
     top = repos[: config.TOP_N_RESEARCH]
@@ -201,7 +224,7 @@ def show_top(repos: list[dict], reviews: dict[str, dict], research: dict) -> Non
 
 def show_limits(repos: list[dict]) -> None:
     capped = sum(1 for repo in repos if repo["issues_capped"])
-    st.header("Limits")
+    st.header("Limits", anchor="limits")
     st.markdown(
         f"""
 - **AI judgments are in the score.** Two ratings from an AI model carry 35% of the default weight.
