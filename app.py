@@ -27,6 +27,12 @@ WEIGHT_LABELS = {
     "total_stars": "Total stars",
 }
 NOT_REVIEWED = "not reviewed"
+REPO_URL = "https://github.com/fl-antariksh-rajkonwar/repo-scout"
+BYLINE = (
+    "Built by Antariksh Rajkonwar · [Website](https://antariksh.netlify.app/) · "
+    "[LinkedIn](https://www.linkedin.com/in/antariksh-rajkonwar/) · "
+    f"[Code]({REPO_URL})"
+)
 NAV_LINKS = (
     "[Top 5 and verdicts](#top-5) [Ranking](#ranking) [Limits](#limits) [Back to top](#top)"
 )
@@ -90,6 +96,7 @@ def show_header(raw: dict, filtered: dict, scored: dict, research: dict) -> None
     with st.container(key="nav"):
         st.markdown(NAV_LINKS)
     st.write("Finds recent AI agent tooling on GitHub, ranks it and researches the top five.")
+    st.caption(BYLINE)
     st.caption(f"Run date: {run_time:%d %B %Y}. Saved results only; nothing on this page is live.")
     researched = sum(1 for item in research["repos"] if item.get("complete"))
     for column, (name, value) in zip(
@@ -245,7 +252,7 @@ def show_limits(repos: list[dict]) -> None:
   AI coding assistant, which is not an independent human review.
 """
     )
-    st.caption("More detail in TRADEOFFS.md.")
+    st.caption(f"More detail in [TRADEOFFS.md]({REPO_URL}/blob/main/TRADEOFFS.md).")
 
 
 def main() -> None:
@@ -260,6 +267,7 @@ def main() -> None:
     show_top(repos, reviews, research)
     show_ranking(repos, verdicts)
     show_limits(repos)
+    st.caption(BYLINE)
 
 
 main()
