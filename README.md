@@ -3,6 +3,24 @@
 Finds recent AI agent tooling on GitHub, ranks it, researches the top five and shows the
 results on a read-only page.
 
+## What it looks like
+
+Live page: <https://repo-scout-antariksh.streamlit.app/>
+
+Free hosting. If it is asleep, click the wake-up button.
+
+![Page title, section links, byline and the four counts](docs/page-top.png)
+
+*The top of the page: how many repositories were found, kept, ranked and researched.*
+
+![Verdict box for davidondrej/cloudroom](docs/verdict.png)
+
+*A verdict: what I would do, why, and what would change my mind.*
+
+![Ranking filters and the top 10 table](docs/ranking.png)
+
+*The ranking: adjustable weights, filters and star-pattern flags.*
+
 ## How it works
 
 | Stage | What happens | Uses |
